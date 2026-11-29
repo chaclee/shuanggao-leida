@@ -1,4 +1,4 @@
-// 双高雷达 · 前沿技术展示版 — 内容数据（截至 2026-11-28，人工整理）
+// 双高雷达 · 前沿技术展示版 — 内容数据（截至 2026-11-29，人工整理）
 // 准确性规则：
 // - 只写公开资料里能查到的事实；每条都写依据来源与版本。
 // - 试验结果数字必须标试验名和来源；不确定的写“在研中，尚未公布关键结果”，不编数字。
@@ -7,9 +7,9 @@
 //   CORALreef Outcomes NCT06008756、ORION-4 NCT03705234、TYDAL-TIMI 78 NCT07028749），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-11-28';
+export const DATA_AS_OF = '2026-11-29';
 export const DATA_CALIBER =
-  '本站收录为人工整理的公开情报（截至 2026-11-28），不是全球试验数据库的全量统计；' +
+  '本站收录为人工整理的公开情报（截至 2026-11-29），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
 
 export const SOURCES = [
@@ -187,6 +187,18 @@ export const DRUGS = [
       { label: '恒瑞医药公告（2026-11-12）· 港交所', url: 'https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200628.pdf' },
       { label: 'NMPA 批准公告（2026-11-12）', url: 'https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20261112141638109.html' },
       { label: 'ClinicalTrials.gov NCT06723652', url: 'https://clinicaltrials.gov/study/NCT06723652' },
+    ],
+  },
+  {
+    id: 'd30', name: 'Vicadrostat', nameEn: 'Vicadrostat（BI 690517）', target: '醛固酮合成酶 CYP11B2',
+    tech: '小分子', stage: 'III期进行中', category: '难治性高血压',
+    mechanism: '醛固酮合成酶抑制剂，与 baxdrostat、lorundrostat 同类机制，抑制 CYP11B2 减少醛固酮生成；与 SGLT2 抑制剂恩格列净联用开发。',
+    indication: '慢性肾病、心力衰竭及高血压合并心血管疾病（在研适应症）；EASi 项目其余三项 III 期试验（EASi-HF Preserved、EASi-HF-Reduced、EASi-PROTKT）正在进行中。',
+    endpoint: 'II期研究中联用恩格列净使尿白蛋白下降约 40%；III期 EASi-KIDNEY 试验（慢性肾病）因独立数据监察委员会评估后认为主要复合终点无显著获益预期，于 2026-09-15 提前终止，未发现新的安全性信号；其余三项 EASi 试验继续进行，尚未公布关键结果。',
+    source: 'Boehringer Ingelheim 公告（2026-09-15）；ClinicalTrials.gov NCT06531824',
+    sourceLinks: [
+      { label: 'Boehringer Ingelheim 公告（2026-09-15）', url: 'https://www.boehringer-ingelheim.com/human-health/boehringer-provides-update-easi-kidney-trial' },
+      { label: 'ClinicalTrials.gov NCT06531824', url: 'https://clinicaltrials.gov/study/NCT06531824' },
     ],
   },
   {
@@ -456,7 +468,7 @@ export const DRUGS = [
   },
 ];
 
-// ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-11-28） ----------------
+// ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-11-29） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
   {
@@ -601,6 +613,17 @@ export const RADAR_EVENTS = [
       { label: '2026 ISH 指南 · Journal of Hypertension', url: 'https://www.ovid.com/jnls/jhypertension/fulltext/10.1097/hjh.0000000000004451~2026-international-society-of-hypertension-global' },
     ],
     drug: '—', target: '高血压管理', tech: '—', stage: '—',
+  },
+  {
+    id: 'e26', date: '2026-09-15', type: '失败/未达终点', level: '重要',
+    title: 'Vicadrostat 联合恩格列净的 EASi-KIDNEY III期试验提前终止',
+    summary: '勃林格殷格翰 2026 年 9 月 15 日宣布，根据独立数据监察委员会的建议，提前终止醛固酮合成酶抑制剂 vicadrostat（BI 690517）联合恩格列净治疗慢性肾病的 III 期试验 EASi-KIDNEY（NCT06531824）：累计数据不支持主要复合终点（肾病进展与心血管风险）有显著临床获益的预期，未发现新的安全性信号。终止决定仅针对 EASi-KIDNEY，EASi 项目其余三项 III 期试验（心力衰竭与 2 型糖尿病合并心血管疾病）继续进行。II 期研究中 vicadrostat 联用恩格列净曾使尿白蛋白下降约 40%，但 III 期未能转化为终点获益。',
+    source: 'Boehringer Ingelheim 公告（2026-09-15）；ClinicalTrials.gov NCT06531824',
+    sourceLinks: [
+      { label: 'Boehringer Ingelheim 公告（2026-09-15）', url: 'https://www.boehringer-ingelheim.com/human-health/boehringer-provides-update-easi-kidney-trial' },
+      { label: 'ClinicalTrials.gov NCT06531824', url: 'https://clinicaltrials.gov/study/NCT06531824' },
+    ],
+    drug: 'Vicadrostat', target: 'CYP11B2', tech: '小分子', stage: 'III期进行中',
   },
   {
     id: 'e3', date: '2026-09', type: '指南更新', level: '重要',
@@ -767,6 +790,11 @@ export const TRIALS = [
     sourceLinks: [
       { label: '恒瑞医药公告（2026-11-12）· 港交所', url: 'https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200628.pdf' },
       { label: 'ClinicalTrials.gov NCT06723652', url: 'https://clinicaltrials.gov/study/NCT06723652' },
+    ], },
+  { id: 't20', trial: 'EASi-KIDNEY', drug: 'Vicadrostat', phase: 'III期', indication: '慢性肾病', endpoint: '肾病进展与心血管风险主要复合终点', status: '已终止', result: '2026-09-15 提前终止：独立数据监察委员会评估认为主要复合终点无显著获益预期；未发现新的安全性信号', nct: 'NCT06531824', changeLog: '2026-09-15 勃林格殷格翰宣布提前终止 EASi-KIDNEY；EASi 项目其余三项 III 期试验继续进行。',
+     sourceLinks: [
+      { label: 'Boehringer Ingelheim 公告（2026-09-15）', url: 'https://www.boehringer-ingelheim.com/human-health/boehringer-provides-update-easi-kidney-trial' },
+      { label: 'ClinicalTrials.gov NCT06531824', url: 'https://clinicaltrials.gov/study/NCT06531824' },
     ], },
   { id: 't4', trial: 'KARDIA-1', drug: 'Zilebesiran', phase: 'II期', indication: '轻中度高血压', endpoint: '3 个月 24 小时平均收缩压变化', status: '已完成（结果已公布）', result: '300 mg 组安慰剂校正 -16.7 mmHg，效果持续至 6 个月（JAMA 2024）', nct: '', changeLog: '2024-02 结果发表 → 2025 年进入 III期 ZENITH。',
      sourceLinks: [
