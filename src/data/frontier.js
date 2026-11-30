@@ -1,15 +1,16 @@
-// 双高雷达 · 前沿技术展示版 — 内容数据（截至 2026-11-29，人工整理）
+// 双高雷达 · 前沿技术展示版 — 内容数据（截至 2026-11-30，人工整理）
 // 准确性规则：
 // - 只写公开资料里能查到的事实；每条都写依据来源与版本。
 // - 试验结果数字必须标试验名和来源；不确定的写“在研中，尚未公布关键结果”，不编数字。
 // - 临床试验编号只写已核实的（BaxHTN NCT06034743、CLEAR Outcomes NCT02993406、
 //   Lp(a)HORIZON NCT04023552、CORALreef Lipids NCT05952856、CORALreef HeFH NCT05952869、
-//   CORALreef Outcomes NCT06008756、ORION-4 NCT03705234、TYDAL-TIMI 78 NCT07028749），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
+//   CORALreef Outcomes NCT06008756、ORION-4 NCT03705234、TYDAL-TIMI 78 NCT07028749、
+//   VESALIUS-CV NCT03872401、CORE NCT05079919、CORE2 NCT05552326），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-11-29';
+export const DATA_AS_OF = '2026-11-30';
 export const DATA_CALIBER =
-  '本站收录为人工整理的公开情报（截至 2026-11-29），不是全球试验数据库的全量统计；' +
+  '本站收录为人工整理的公开情报（截至 2026-11-30），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
 
 export const SOURCES = [
@@ -74,14 +75,16 @@ export const DRUGS = [
     id: 'd4', name: '依洛尤单抗', nameEn: 'Evolocumab', target: 'PCSK9',
     tech: '单克隆抗体', stage: '已上市', category: '降脂',
     mechanism: '单克隆抗体结合 PCSK9，阻止其降解 LDL 受体，肝细胞 LDL 受体增多，LDL-C 清除加快。',
-    indication: '家族性高胆固醇血症、已确诊动脉粥样硬化性心血管疾病且 LDL-C 未达标者。',
-    endpoint: 'LDL-C 降幅约 59%；FOURIER 试验：主要心血管事件 HR 0.85。',
-    source: 'FOURIER 试验（NEJM 2017）；药品说明书',
+    indication: '家族性高胆固醇血症、已确诊动脉粥样硬化性心血管疾病且 LDL-C 未达标者；2026-10-09 起 FDA 适应证扩大至无心梗/卒中史但风险增加的成人一级预防。',
+    endpoint: 'LDL-C 降幅约 59%；FOURIER 试验：主要心血管事件 HR 0.85；VESALIUS-CV 试验（12,257 名无心梗/卒中史高危患者）：三组分 MACE HR 0.75，四组分 MACE HR 0.81。',
+    source: 'FOURIER 试验（NEJM 2017）；VESALIUS-CV 试验（NEJM 2026）；FDA 补充批准函（2026-10-09）；药品说明书',
     image: 'https://upload.wikimedia.org/wikipedia/commons/1/18/Antibody_IgG1_structure.png',
     imageCaption: '单克隆抗体（IgG1）结构示意（非本产品实物）',
     imageCredit: 'Wikimedia Commons',
     sourceLinks: [
       { label: 'FOURIER（NEJM 2017）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/28304224/' },
+      { label: 'VESALIUS-CV（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/41211925/' },
+      { label: 'FDA 补充批准函（2026-10-09）', url: 'https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125522Orig1s047ltr.pdf' },
     ],
   },
   {
@@ -466,9 +469,26 @@ export const DRUGS = [
       { label: '高血压疫苗 · PubMed检索', url: 'https://pubmed.ncbi.nlm.nih.gov/?term=hypertension+vaccine+angiotensin+II' },
     ],
   },
+  {
+    id: 'd31', name: '奥利萨森', nameEn: 'Olezarsen（Tryngolza）', target: 'APOC3',
+    tech: '反义寡核苷酸（ASO）', stage: '已上市', category: '降脂',
+    mechanism: '反义寡核苷酸，靶向肝脏载脂蛋白 C-III（apoC-III）的 mRNA，减少 apoC-III 生成，促进富含甘油三酯脂蛋白的分解与清除。',
+    indication: '重度高甘油三酯血症：美国 FDA 于 2026 年 6 月批准用于空腹甘油三酯 ≥500 mg/dL 的成人，降低甘油三酯与急性胰腺炎风险；欧盟委员会于 2026 年 11 月 17 日批准用于空腹甘油三酯 ≥880 mg/dL 的成人，作为饮食辅助与联合降脂治疗。另已获批用于家族性乳糜微粒血症综合征（FCS）。',
+    endpoint: 'CORE / CORE2 两项 III期试验（1,061 人）：6 个月时空腹甘油三酯安慰剂校正降幅 49.2–72.2 个百分点（按剂量与试验不同）；急性胰腺炎发生率低于安慰剂（率比 0.15）。',
+    source: 'CORE / CORE2 试验（NEJM 2026）；Ionis 公告（2026-11-17）；FDA 批准公告（2026-06）',
+    image: null,
+    imageCaption: '暂无实物图',
+    imageCredit: '',
+    sourceLinks: [
+      { label: 'CORE / CORE2（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/41211918/' },
+      { label: 'Ionis 公告（2026-11-17）· 欧盟批准', url: 'https://ir.ionis.com/news-releases/news-release-details/tryngolzatm-olezarsen-approved-eu-severe-hypertriglyceridemia' },
+      { label: 'ClinicalTrials.gov NCT05079919', url: 'https://clinicaltrials.gov/study/NCT05079919' },
+      { label: 'ClinicalTrials.gov NCT05552326', url: 'https://clinicaltrials.gov/study/NCT05552326' },
+    ],
+  },
 ];
 
-// ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-11-29） ----------------
+// ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-11-30） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
   {
@@ -512,6 +532,18 @@ export const RADAR_EVENTS = [
       { label: '网状 Meta 分析全文 · Frontiers', url: 'https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1960814/full' },
     ],
     drug: '—', target: 'Lp(a)', tech: '—', stage: '—',
+  },
+  {
+    id: 'e27', date: '2026-11-17', type: '获批', level: '重大',
+    title: 'Olezarsen（Tryngolza）获欧盟批准用于重度高甘油三酯血症：首个针对该人群的 RNA 靶向疗法',
+    summary: '欧洲委员会批准 Ionis 的 olezarsen（商品名 Tryngolza）用于成人重度高甘油三酯血症（空腹甘油三酯 ≥880 mg/dL），作为饮食辅助与联合降脂治疗，适用于急性胰腺炎高风险人群；此前 10 月已获 CHMP 积极意见。这是欧盟首个获批用于该人群的 RNA 靶向疗法。批准基于两项 III期试验 CORE（NCT05079919）与 CORE2（NCT05552326），共 1,061 名重度高甘油三酯血症患者：6 个月时空腹甘油三酯安慰剂校正降幅为 49.2–72.2 个百分点（按剂量与试验不同），急性胰腺炎发生率低于安慰剂（率比 0.15）。美国 FDA 已于 2026 年 6 月批准其用于空腹甘油三酯 ≥500 mg/dL 的重度高甘油三酯血症成人；该药此前已获批用于家族性乳糜微粒血症综合征（FCS）。',
+    source: 'Ionis 公告（2026-11-17）；CORE / CORE2 试验（NEJM 2026）',
+    sourceLinks: [
+      { label: 'Ionis 公告（2026-11-17）· 欧盟批准', url: 'https://ir.ionis.com/news-releases/news-release-details/tryngolzatm-olezarsen-approved-eu-severe-hypertriglyceridemia' },
+      { label: 'CORE / CORE2（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/41211918/' },
+      { label: 'ClinicalTrials.gov NCT05079919', url: 'https://clinicaltrials.gov/study/NCT05079919' },
+    ],
+    drug: 'Olezarsen', target: 'APOC3', tech: '反义寡核苷酸', stage: '已上市',
   },
   {
     id: 'e2', date: '2026-11-16', type: '获批', level: '重大',
@@ -613,6 +645,18 @@ export const RADAR_EVENTS = [
       { label: '2026 ISH 指南 · Journal of Hypertension', url: 'https://www.ovid.com/jnls/jhypertension/fulltext/10.1097/hjh.0000000000004451~2026-international-society-of-hypertension-global' },
     ],
     drug: '—', target: '高血压管理', tech: '—', stage: '—',
+  },
+  {
+    id: 'e28', date: '2026-10-09', type: '获批', level: '重大',
+    title: '依洛尤单抗（Repatha）获 FDA 扩大适应证：首次覆盖无心梗/卒中史的高危人群一级预防',
+    summary: '美国 FDA 批准依洛尤单抗（Repatha）的补充生物制品许可申请，将降低主要心血管事件风险的适应证扩大至“风险增加的成人”，不再限于已有心梗或卒中史者。依据为 III期 VESALIUS-CV 试验（12,257 名动脉粥样硬化或高危糖尿病患者，均无心梗/卒中史，LDL-C ≥90 mg/dL，中位随访 4.6 年）：三组分主要终点（冠心病死亡、心梗、缺血性卒中）5 年发生率 6.2% vs 8.0%，HR 0.75（95% CI 0.65–0.86）；四组分终点（加缺血驱动的动脉血运重建）HR 0.81。这是首个在无事件史高危人群中证实心血管结局获益的 PCSK9 抑制剂试验。AHA 2026 年会同期公布的预设分析显示，首次卒中风险降低 24%。',
+    source: 'FDA 补充批准函（BLA 125522/S-047，2026-10-09）；VESALIUS-CV 试验（NEJM 2026）',
+    sourceLinks: [
+      { label: 'FDA 补充批准函（2026-10-09）', url: 'https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125522Orig1s047ltr.pdf' },
+      { label: 'VESALIUS-CV（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/41211925/' },
+      { label: 'ClinicalTrials.gov NCT03872401', url: 'https://clinicaltrials.gov/study/NCT03872401' },
+    ],
+    drug: '依洛尤单抗', target: 'PCSK9', tech: '单克隆抗体', stage: '已上市',
   },
   {
     id: 'e26', date: '2026-09-15', type: '失败/未达终点', level: '重要',
@@ -826,6 +870,17 @@ export const TRIALS = [
      sourceLinks: [
       { label: 'FOURIER（NEJM 2017）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/28304224/' },
     ], },
+  { id: 't21', trial: 'VESALIUS-CV', drug: '依洛尤单抗', phase: 'III期', indication: '动脉粥样硬化或高危糖尿病、无心梗/卒中史', endpoint: '主要心血管事件（MACE）', status: '已完成（结果已公布）', result: '三组分 MACE HR 0.75（6.2% vs 8.0%，5 年），四组分 MACE HR 0.81（NEJM 2026）；2026-10-09 FDA 扩大适应证至一级预防', nct: 'NCT03872401', changeLog: '2025-11 AHA 2025 年会公布主要结果并发表于 NEJM → 2026-10-09 FDA 批准扩大适应证至无心梗/卒中史的高危成人。',
+     sourceLinks: [
+      { label: 'VESALIUS-CV（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/41211925/' },
+      { label: 'ClinicalTrials.gov NCT03872401', url: 'https://clinicaltrials.gov/study/NCT03872401' },
+    ], },
+  { id: 't22', trial: 'CORE / CORE2', drug: 'Olezarsen', phase: 'III期', indication: '重度高甘油三酯血症', endpoint: '6 个月空腹甘油三酯较基线变化', status: '已完成（结果已公布）', result: '6 个月甘油三酯安慰剂校正降幅 -49.2 至 -72.2 个百分点；急性胰腺炎率比 0.15（NEJM 2026）；2026-11-17 获欧盟批准用于空腹甘油三酯 ≥880 mg/dL 成人', nct: 'NCT05079919 / NCT05552326', changeLog: '2025-11 AHA 2025 年会公布结果并发表于 NEJM → 2026-06 获美国 FDA 批准（甘油三酯 ≥500 mg/dL）→ 2026-11-17 获欧盟批准（甘油三酯 ≥880 mg/dL）。',
+     sourceLinks: [
+      { label: 'CORE / CORE2（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/41211918/' },
+      { label: 'ClinicalTrials.gov NCT05079919', url: 'https://clinicaltrials.gov/study/NCT05079919' },
+      { label: 'ClinicalTrials.gov NCT05552326', url: 'https://clinicaltrials.gov/study/NCT05552326' },
+    ], },
   { id: 't9', trial: 'ODYSSEY OUTCOMES', drug: '阿利西尤单抗', phase: 'III期', indication: '急性冠脉综合征后', endpoint: '主要心血管事件（MACE）', status: '已完成（结果已公布）', result: 'MACE HR 0.85（NEJM 2018）', nct: '', changeLog: '2018 年结果发表。',
      sourceLinks: [
       { label: 'ODYSSEY OUTCOMES（NEJM 2018）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/30403574/' },
@@ -920,6 +975,10 @@ export const EVIDENCE_MACE = [
   { drug: '依洛尤单抗（FOURIER）', result: 'HR 0.85', note: '主要心血管事件风险下降约 15%', source: 'NEJM 2017',
     sourceLinks: [
       { label: 'FOURIER（NEJM 2017）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/28304224/' },
+    ], },
+  { drug: '依洛尤单抗（VESALIUS-CV）', result: 'HR 0.75（三组分）/ 0.81（四组分）', note: '无心梗/卒中史的高危人群一级预防；2026-10-09 FDA 扩大适应证', source: 'NEJM 2026',
+    sourceLinks: [
+      { label: 'VESALIUS-CV（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/41211925/' },
     ], },
   { drug: '阿利西尤单抗（ODYSSEY OUTCOMES）', result: 'HR 0.85', note: '主要心血管事件风险下降约 15%', source: 'NEJM 2018',
     sourceLinks: [
