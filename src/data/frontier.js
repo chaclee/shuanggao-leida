@@ -1,4 +1,4 @@
-// 双高雷达 · 前沿技术展示版 — 内容数据（截至 2026-11-30，人工整理）
+// 双高雷达 · 前沿技术展示版 — 内容数据（截至 2026-12-01，人工整理）
 // 准确性规则：
 // - 只写公开资料里能查到的事实；每条都写依据来源与版本。
 // - 试验结果数字必须标试验名和来源；不确定的写“在研中，尚未公布关键结果”，不编数字。
@@ -8,9 +8,9 @@
 //   VESALIUS-CV NCT03872401、CORE NCT05079919、CORE2 NCT05552326），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-11-30';
+export const DATA_AS_OF = '2026-12-01';
 export const DATA_CALIBER =
-  '本站收录为人工整理的公开情报（截至 2026-11-30），不是全球试验数据库的全量统计；' +
+  '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
 
 export const SOURCES = [
@@ -122,8 +122,8 @@ export const DRUGS = [
     tech: '口服小分子', stage: '已上市', category: '降脂',
     mechanism: '新型大环肽，口服后结合 PCSK9，阻止其与 LDL 受体结合，增加肝细胞表面 LDL 受体数量，加速 LDL-C 清除；每日一次口服，空腹服用、服药后 30 分钟内禁食。',
     indication: '成人高胆固醇血症（含杂合子家族性高胆固醇血症），作为饮食与运动的辅助治疗。',
-    endpoint: 'CORALreef Lipids III期：24 周 LDL-C 较基线下降 57.1%，安慰剂校正降幅 55.8 个百分点（约 56%）；CORALreef HeFH：安慰剂校正降幅约 59%；心血管结局试验 CORALreef Outcomes（14,500 余人）进行中，尚未公布关键结果。',
-    source: 'CORALreef Lipids 试验（NEJM 2026），ClinicalTrials.gov NCT05952856；FDA 批准公告（2026-07）',
+    endpoint: 'CORALreef Lipids III期：24 周 LDL-C 较基线下降 57.1%，安慰剂校正降幅 55.8 个百分点（约 56%）；CORALreef HeFH：安慰剂校正降幅约 59%；CORALreef Extension 延长研究（2,774 人，AHA 2026）：LDL-C 降幅持续至 104 周，延长研究第 8 周较原试验基线 -57.5%，因不良事件停药率 1.6%；PREVENT 风险分层分析显示无心血管病史人群各风险组 24 周安慰剂校正降幅 57%–63%。心血管结局试验 CORALreef Outcomes（14,500 余人）进行中，尚未公布关键结果。',
+    source: 'CORALreef Lipids 试验（NEJM 2026），ClinicalTrials.gov NCT05952856；AHA 2026 年会摘要（CORALreef Extension，NCT06492291）；FDA 批准公告（2026-07）',
     image: 'https://upload.wikimedia.org/wikipedia/commons/1/18/Enlicitide_decanoate.svg',
     imageCaption: '化学结构式（Enlicitide decanoate）',
     imageCredit: 'Wikimedia Commons',
@@ -131,6 +131,8 @@ export const DRUGS = [
       { label: 'FDA 批准公告（2026-07）', url: 'https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-pcsk9-inhibitor-lower-ldl-cholesterol-adults-high-cholesterol' },
       { label: 'CORALreef Lipids（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/41879224/' },
       { label: 'ClinicalTrials.gov NCT05952856', url: 'https://clinicaltrials.gov/study/NCT05952856' },
+      { label: 'CORALreef Extension（AHA 2026 摘要）· AJMC 报道', url: 'https://www.ajmc.com/view/enlicitide-ldl-c-lowering-holds-across-risk-levels-up-to-2-years' },
+      { label: 'ClinicalTrials.gov NCT06492291', url: 'https://clinicaltrials.gov/study/NCT06492291' },
     ],
   },
   {
@@ -488,7 +490,7 @@ export const DRUGS = [
   },
 ];
 
-// ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-11-30） ----------------
+// ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-01） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
   {
@@ -623,6 +625,18 @@ export const RADAR_EVENTS = [
       { label: '伦敦玛丽女王大学新闻稿（2026-11-09）', url: 'https://www.qmul.ac.uk/whri/latest-news/2026/items/new-treatment-may-cure-common-hormonal-cause-of-high-blood-pressure.php' },
     ],
     drug: 'Baxdrostat', target: 'CYP11B2', tech: '小分子', stage: '已上市',
+  },
+  {
+    id: 'e29', date: '2026-11-06', type: '结果公布', level: '重要',
+    title: 'Enlicitide 在 AHA 2026 公布长期数据：降 LDL 效果持续两年，各风险分层均有效',
+    summary: '默沙东在 AHA 2026 年会（11 月 6–9 日，芝加哥）公布 enlicitide 两项新分析：①CORALreef Extension 开放标签延长研究中期分析，2,774 名完成原试验的患者继续每日口服 20 mg，LDL-C 降幅持续至 104 周（延长研究第 8 周较原试验基线下降 57.5%，非 HDL-C -51.5%、apoB -49.8%、Lp(a) 中位 -27.5%），因不良事件停药率 1.6%，无药物相关严重不良事件；②CORALreef Lipids 的 PREVENT 风险分层分析，843 名无心血管病史受试者按 10 年风险分组后，24 周安慰剂校正 LDL-C 降幅为 57%–63%，各风险组均有更多患者 LDL-C 降至 70 mg/dL 以下。两项均为会议摘要，尚未经同行评审发表；延长研究为单臂开放标签、无对照组，且摘要图显示持续用药者平均降幅由早期的约 65% 收窄至 104 周时的约 50%。心血管结局试验 CORALreef Outcomes 仍在进行中。',
+    source: 'AHA 2026 年会摘要（Ballantyne 等，CORALreef Extension；Navar 等，PREVENT 风险分层分析）；ClinicalTrials.gov NCT06492291',
+    sourceLinks: [
+      { label: 'AJMC 报道（2026-11-02）', url: 'https://www.ajmc.com/view/enlicitide-ldl-c-lowering-holds-across-risk-levels-up-to-2-years' },
+      { label: 'HCPLive 报道（2026-11-21）', url: 'https://www.hcplive.com/view/coralreef-extension-enlicitide-sustains-ldl-c-reductions-in-interim-analysis-of-ole' },
+      { label: 'ClinicalTrials.gov NCT06492291', url: 'https://clinicaltrials.gov/study/NCT06492291' },
+    ],
+    drug: 'Enlicitide', target: 'PCSK9', tech: '口服小分子', stage: '已上市',
   },
   {
     id: 'e16', date: '2026-11-03', type: '结果公布', level: '重要',
@@ -911,6 +925,11 @@ export const TRIALS = [
      sourceLinks: [
       { label: 'SPYRAL HTN-ON MED（Lancet 2022）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/35390320/' },
       { label: 'RADIANCE-HTN SOLO（Lancet 2018）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/29803590/' },
+    ], },
+  { id: 't23', trial: 'CORALreef Extension', drug: 'Enlicitide', phase: 'III期延长', indication: '高胆固醇血症（完成 CORALreef Lipids / HeFH / AddOn 者）', endpoint: '长期安全性与 LDL-C 等指标较原试验基线变化', status: '进行中（中期结果已公布）', result: '中期分析（2,774 人）：延长研究第 8 周 LDL-C 较原试验基线 -57.5%，降幅持续至 104 周；因不良事件停药率 1.6%，无药物相关严重不良事件（AHA 2026）', nct: 'NCT06492291', changeLog: '2026-11 AHA 2026 年会公布中期分析：2,774 人入组，LDL-C 降幅持续至 104 周 → 3 年延长研究继续进行中。',
+    sourceLinks: [
+      { label: 'AJMC 报道（2026-11-02）', url: 'https://www.ajmc.com/view/enlicitide-ldl-c-lowering-holds-across-risk-levels-up-to-2-years' },
+      { label: 'ClinicalTrials.gov NCT06492291', url: 'https://clinicaltrials.gov/study/NCT06492291' },
     ], },
 ];
 
