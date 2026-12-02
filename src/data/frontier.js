@@ -8,7 +8,7 @@
 //   VESALIUS-CV NCT03872401、CORE NCT05079919、CORE2 NCT05552326），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-01';
+export const DATA_AS_OF = '2026-12-02';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -446,8 +446,8 @@ export const DRUGS = [
     tech: '器械', stage: '已上市', category: '难治性高血压',
     mechanism: '经导管射频或超声消融肾动脉周围交感神经，降低交感神经活性与肾素释放。',
     indication: '难治性高血压或药物不耐受的患者（器械治疗）。',
-    endpoint: '多项随机对照试验（SPYRAL HTN-ON MED、RADIANCE-HTN）显示诊室收缩压较对照组多降约 5–10 mmHg；美国 FDA 于 2023 年 11 月批准两款器械。',
-    source: 'SPYRAL HTN-ON MED、RADIANCE-HTN 试验；FDA 批准公告（2023-11）',
+    endpoint: '多项随机对照试验（SPYRAL HTN-ON MED、RADIANCE-HTN）显示诊室收缩压较对照组多降约 5–10 mmHg；美国 FDA 于 2023 年 11 月批准两款器械；2026 年 11 月 30 日 FDA 又批准桡动脉入路导管 Symplicity Spyral+，可经手腕桡动脉完成手术（未报告该导管自身的新临床数据）。',
+    source: 'SPYRAL HTN-ON MED、RADIANCE-HTN 试验；FDA 批准公告（2023-11）；美敦力公告（2026-11-30）',
     image: 'https://upload.wikimedia.org/wikipedia/commons/9/96/Renale_Denervation_Katholisches_Klinikum_Essen.jpg',
     imageCaption: '肾去神经术治疗示意图',
     imageCredit: 'Wikimedia Commons',
@@ -455,6 +455,7 @@ export const DRUGS = [
       { label: 'SPYRAL HTN-ON MED（Lancet 2022）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/35390320/' },
       { label: 'RADIANCE-HTN SOLO（Lancet 2018）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/29803590/' },
       { label: 'FDA 批准公告（2023-11）', url: 'https://www.fda.gov/news-events/press-announcements/fda-roundup-november-17-2023' },
+      { label: '美敦力 Spyral+ 获批公告（2026-11-30）· PR Newswire', url: 'https://www.prnewswire.com/news-releases/medtronic-announces-fda-approval-for-symplicity-spyral-renal-denervation-catheter-optimized-for-radial-access-for-patients-with-uncontrolled-hypertension-302953043.html' },
     ],
   },
   {
@@ -493,6 +494,16 @@ export const DRUGS = [
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-01） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
+  {
+    id: 'e31', date: '2026-11-30', type: '获批', level: '一般',
+    title: '美敦力 Symplicity Spyral+ 获 FDA 批准：首款桡动脉入路肾去神经术导管',
+    summary: '美敦力宣布，美国 FDA 批准 Symplicity Spyral+ 肾去神经术（RDN）导管上市，这是美国首款专为桡动脉入路设计的肾去神经术导管，配合 Symplicity Spyral 系统用于未控制高血压患者。Spyral+ 让医生可经手腕桡动脉（而非传统的股动脉）完成肾去神经术：导管加长至 156 cm，近端采用更柔韧的镍钛合金轴，以适应从手腕到达肾动脉的路径；桡动脉入路在介入操作中通常伴随更少的穿刺部位并发症、更舒适和更快的恢复。此次获批未报告 Spyral+ 自身的新临床结局数据，降压证据仍来自 SPYRAL HTN 临床项目（入组 5,000 余人）。原版 Symplicity Spyral 系统于 2023 年 11 月获 FDA 批准。',
+    source: '美敦力公告（2026-11-30）',
+    sourceLinks: [
+      { label: '美敦力公告（2026-11-30）· PR Newswire', url: 'https://www.prnewswire.com/news-releases/medtronic-announces-fda-approval-for-symplicity-spyral-renal-denervation-catheter-optimized-for-radial-access-for-patients-with-uncontrolled-hypertension-302953043.html' },
+    ],
+    drug: '肾去神经术', target: '肾交感神经', tech: '器械', stage: '已上市',
+  },
   {
     id: 'e21', date: '2026-11-26', type: '获批', level: '重大',
     title: 'Obicetrapib 获英国 MHRA 批准上市：口服 CETP 抑制剂单药与复方双双获批',
@@ -921,7 +932,7 @@ export const TRIALS = [
      sourceLinks: [
       { label: 'PRECISION（Lancet 2022）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/36356632/' },
     ], },
-  { id: 't15', trial: 'SPYRAL HTN-ON MED / RADIANCE-HTN', drug: '肾去神经术', phase: 'II–III期', indication: '难治性 / 轻中度高血压', endpoint: '诊室与动态收缩压变化', status: '已完成（结果已公布）', result: '诊室收缩压较对照组多降约 5–10 mmHg；2023-11 美国 FDA 批准两款器械', nct: '', changeLog: '多项试验陆续发表 → 2023-11 FDA 批准器械，纳入临床可选方案。',
+  { id: 't15', trial: 'SPYRAL HTN-ON MED / RADIANCE-HTN', drug: '肾去神经术', phase: 'II–III期', indication: '难治性 / 轻中度高血压', endpoint: '诊室与动态收缩压变化', status: '已完成（结果已公布）', result: '诊室收缩压较对照组多降约 5–10 mmHg；2023-11 美国 FDA 批准两款器械', nct: '', changeLog: '多项试验陆续发表 → 2023-11 FDA 批准器械，纳入临床可选方案 → 2026-11-30 FDA 批准桡动脉入路导管 Symplicity Spyral+（无新临床数据）。',
      sourceLinks: [
       { label: 'SPYRAL HTN-ON MED（Lancet 2022）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/35390320/' },
       { label: 'RADIANCE-HTN SOLO（Lancet 2018）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/29803590/' },
