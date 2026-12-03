@@ -5,10 +5,11 @@
 // - 临床试验编号只写已核实的（BaxHTN NCT06034743、CLEAR Outcomes NCT02993406、
 //   Lp(a)HORIZON NCT04023552、CORALreef Lipids NCT05952856、CORALreef HeFH NCT05952869、
 //   CORALreef Outcomes NCT06008756、ORION-4 NCT03705234、TYDAL-TIMI 78 NCT07028749、
-//   VESALIUS-CV NCT03872401、CORE NCT05079919、CORE2 NCT05552326），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
+//   VESALIUS-CV NCT03872401、CORE NCT05079919、CORE2 NCT05552326、FigHTN NCT05432167、
+//   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-02';
+export const DATA_AS_OF = '2026-12-03';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -382,13 +383,16 @@ export const DRUGS = [
     tech: '小分子', stage: '已上市', category: '难治性高血压',
     mechanism: '高选择性醛固酮合成酶抑制剂，阻断 CYP11B2，减少醛固酮生成；治疗剂量下不抑制皮质醇合成。',
     indication: '未控制或难治性高血压（在标准治疗基础上加用）；美国 FDA 于 2026 年 5 月 15 日批准（商品名 Baxfendy），推荐剂量 2 mg 每日一次。',
-    endpoint: 'BaxHTN III期：2 mg 组 12 周诊室收缩压较基线下降 15.7 mmHg，安慰剂校正下降 9.8 mmHg；1 mg 组安慰剂校正下降 8.7 mmHg。II期 BrigHTN：2 mg 组安慰剂校正下降约 11 mmHg。美国 FDA 2026 年 5 月 15 日批准用于联用治疗未控制高血压。2026-11-06 NEJM 通讯：14 例原发性醛固酮增多症患者服药 6–12 个月后停药，随访最长 2 年，醛固酮标志物仍比治疗前低 99%，收缩压平均低 25 mmHg，近四分之一停用全部降压药且血压正常；为小样本观察性随访，前瞻性 ELIXIR 试验正在验证。',
-    source: 'BaxHTN 试验（NEJM 2025），ClinicalTrials.gov NCT06034743；BrigHTN 试验（NEJM 2023）；FDA 批准（2026-05-15）',
+    endpoint: 'BaxHTN III期：2 mg 组 12 周诊室收缩压较基线下降 15.7 mmHg，安慰剂校正下降 9.8 mmHg；1 mg 组安慰剂校正下降 8.7 mmHg。II期 BrigHTN：2 mg 组安慰剂校正下降约 11 mmHg。美国 FDA 2026 年 5 月 15 日批准用于联用治疗未控制高血压。2026-11-06 NEJM 通讯：14 例原发性醛固酮增多症患者服药 6–12 个月后停药，随访最长 2 年，醛固酮标志物仍比治疗前低 99%，收缩压平均低 25 mmHg，近四分之一停用全部降压药且血压正常；为小样本观察性随访，前瞻性 ELIXIR 试验正在验证。II期 FigHTN（慢性肾病合并未控制高血压，195 例）：26 周时收缩压安慰剂校正下降 8.1 mmHg，尿白蛋白/肌酐比值较安慰剂组低 55.2%；2026-10-21 CJASN 事后中介分析提示，尿白蛋白降幅中仅约 13% 经由降压介导，提示可能存在不依赖降压的肾脏保护作用（探索性分析，尚待 III期验证）。',
+    source: 'BaxHTN 试验（NEJM 2025），ClinicalTrials.gov NCT06034743；BrigHTN 试验（NEJM 2023）；FDA 批准（2026-05-15）；FigHTN 试验（JASN 2026），ClinicalTrials.gov NCT05432167',
     image: 'https://upload.wikimedia.org/wikipedia/commons/d/df/Baxdrostat.svg',
     imageCaption: '化学结构式',
     imageCredit: 'Wikimedia Commons',
     sourceLinks: [
       { label: 'BaxHTN（NEJM 2025）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/40888730/' },
+      { label: 'FigHTN（JASN 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/40913594/' },
+      { label: 'FigHTN 中介分析（CJASN 2026）', url: 'https://journals.lww.com/cjasn/fulltext/10.2215/cjn.0000001248~effects-of-aldosterone-synthase-inhibitor-baxdrostat-on' },
+      { label: 'ClinicalTrials.gov NCT05432167', url: 'https://clinicaltrials.gov/study/NCT05432167' },
       { label: '停药后持续缓解（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/43001732/' },
       { label: 'ClinicalTrials.gov NCT06034743', url: 'https://clinicaltrials.gov/study/NCT06034743' },
       { label: 'FDA 批准文件（NDA 219878）', url: 'https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219878Orig1s000Approv.pdf' },
@@ -728,6 +732,18 @@ export const RADAR_EVENTS = [
     drug: 'Baxdrostat', target: 'CYP11B2', tech: '小分子', stage: '已上市',
   },
   {
+    id: 'e32', date: '2025-09-06', type: '结果公布', level: '重要',
+    title: 'Baxdrostat FigHTN II期试验：慢性肾病合并未控制高血压患者收缩压降 8.1 mmHg，尿白蛋白降 55%',
+    summary: 'II期 FigHTN 试验（195 名慢性肾病合并未控制高血压患者，平均 eGFR 44 ml/min/1.73 m²）在 2025 年美国心脏协会高血压科学年会公布、同步发表于《美国肾脏病学会杂志》：加用 baxdrostat 26 周后，收缩压较安慰剂组多降 8.1 mmHg，尿白蛋白/肌酐比值（UACR）较安慰剂组低 55.2%。高钾血症发生率 41%，安慰剂组 5%；严重不良事件 9% 对 3%，无死亡。2026 年 10 月 21 日《美国肾脏病学会临床杂志》的事后中介分析显示，尿白蛋白降幅中仅约 13% 经由收缩压下降介导，提示 baxdrostat 可能通过不依赖降压的途径发挥肾脏保护作用，但该分析为探索性、随访仅 26 周。能否延缓肾功能衰竭尚待验证：baxdrostat 联合达格列净的两项 III期试验 BaxDuo-Arctic 与 BaxDuo-Pacific 正在进行中。',
+    source: 'FigHTN 试验（JASN 2026），ClinicalTrials.gov NCT05432167；CJASN 中介分析（2026-10-21）',
+    sourceLinks: [
+      { label: 'FigHTN（JASN 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/40913594/' },
+      { label: 'FigHTN 中介分析（CJASN 2026）', url: 'https://journals.lww.com/cjasn/fulltext/10.2215/cjn.0000001248~effects-of-aldosterone-synthase-inhibitor-baxdrostat-on' },
+      { label: 'ClinicalTrials.gov NCT05432167', url: 'https://clinicaltrials.gov/study/NCT05432167' },
+    ],
+    drug: 'Baxdrostat', target: 'CYP11B2', tech: '小分子', stage: '已上市',
+  },
+  {
     id: 'e4', date: '2025-08-30', type: '结果公布', level: '重大',
     title: 'BaxHTN III期结果在 ESC 大会公布并发表于 NEJM',
     summary: '796 名未控制或难治性高血压患者随机接受 baxdrostat 1 mg、2 mg 或安慰剂，12 周时 2 mg 组诊室收缩压较基线下降 15.7 mmHg，安慰剂校正下降 9.8 mmHg；1 mg 组安慰剂校正下降 8.7 mmHg。两剂量均达到主要终点与全部次要终点。主要安全性关注点为高钾血症（2 mg 组血钾 > 6.0 mmol/L 占 3.0%，安慰剂组 0.4%）。',
@@ -849,6 +865,11 @@ export const TRIALS = [
   { id: 't3', trial: 'BrigHTN', drug: 'Baxdrostat', phase: 'II期', indication: '难治性高血压', endpoint: '12 周诊室收缩压变化', status: '已完成（结果已公布）', result: '2 mg 组安慰剂校正下降约 11 mmHg（NEJM 2023）', nct: '', changeLog: '2023-02 结果发表；HALO 试验（未控制高血压）同期未达主要终点。',
      sourceLinks: [
       { label: 'BrigHTN（NEJM 2023）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/36342143/' },
+    ], },
+  { id: 't24', trial: 'FigHTN', drug: 'Baxdrostat', phase: 'II期', indication: '慢性肾病合并未控制高血压', endpoint: '26 周诊室收缩压较基线变化', status: '已完成（结果已公布）', result: '收缩压安慰剂校正 -8.1 mmHg；UACR 较安慰剂组低 55.2%（JASN 2026）', nct: 'NCT05432167', changeLog: '2025-09 AHA 高血压科学年会公布并发表于 JASN → 2026-10-21 CJASN 中介分析：尿白蛋白降幅仅约 13% 经降压介导 → 联合达格列净的两项 III期试验 BaxDuo-Arctic / BaxDuo-Pacific 进行中。',
+     sourceLinks: [
+      { label: 'FigHTN（JASN 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/40913594/' },
+      { label: 'ClinicalTrials.gov NCT05432167', url: 'https://clinicaltrials.gov/study/NCT05432167' },
     ], },
   { id: 't18', trial: 'Launch-HTN', drug: 'Lorundrostat', phase: 'III期', indication: '未控制 / 难治性高血压', endpoint: '6 周自动诊室收缩压较基线变化', status: '已完成（结果已公布）', result: '50 mg 组 6 周安慰剂校正 -9.1 mmHg，12 周 -11.7 mmHg（JAMA 2025）；延长试验 Transform-HTN 48 周降幅维持 17.8 mmHg', nct: 'NCT06153693', changeLog: '2025-03 III期 topline 达主要终点 → 2025-06 发表于 JAMA → 2026-11-08 Transform-HTN 48 周数据在 AHA 2026 公布 → FDA 审评中，PDUFA 目标日期 2026-12-22。',
     sourceLinks: [
