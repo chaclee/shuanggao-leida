@@ -21,7 +21,7 @@ export default function TrialsPage() {
       <h2 className="page-title">试验追踪</h2>
       <p className="page-intro">
         双高领域关键临床试验列表。状态变更留痕见每条的“变更记录”。
-        临床试验编号只写了已核实的三项（BaxHTN、CLEAR Outcomes、Lp(a)HORIZON），其余只写试验名与公开来源，不写不确定的编号。
+        临床试验编号均为已在 ClinicalTrials.gov 或原文核实的编号，未核实的只写试验名与公开来源，不写不确定的编号。
       </p>
       <div className="filters">
         <div className="grow">
