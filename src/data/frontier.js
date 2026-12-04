@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-03';
+export const DATA_AS_OF = '2026-12-04';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -299,12 +299,13 @@ export const DRUGS = [
     tech: '基因编辑', stage: '早期在研', category: '降脂',
     mechanism: '体内碱基编辑技术，一次给药永久性失活肝脏 PCSK9 基因。',
     indication: '家族性高胆固醇血症（探索性适应症）。',
-    endpoint: 'I期探索性研究，安全性信号仍在评估中，尚未公布关键结果。',
-    source: '企业公告与 I 期试验登记',
+    endpoint: 'I期 Heart-1 试验（10 人）：最高剂量组 PCSK9 降幅最高 84%、LDL-C 降幅最高 55%；一名受试者出现治疗相关的转氨酶升高与血小板减少后停止入组，研发重心已转向下一代产品 VERVE-102。',
+    source: 'Heart-1 试验登记；VERVE-102 综述（Expert Opin Drug Metab Toxicol 2026）',
     image: 'https://upload.wikimedia.org/wikipedia/commons/1/1e/DsDNA_break_repair_and_CRISPR-based_genome_editing.svg',
     imageCaption: '基因编辑（CRISPR）机制示意（非本产品实物）',
     imageCredit: 'Wikimedia Commons',
     sourceLinks: [
+      { label: 'VERVE-102 综述（Expert Opin Drug Metab Toxicol 2026）', url: 'https://www.tandfonline.com/doi/full/10.1080/13543784.2026.2766497' },
       { label: 'VERVE-101 · ClinicalTrials.gov检索', url: 'https://clinicaltrials.gov/search?term=VERVE-101' },
     ],
   },
@@ -493,9 +494,24 @@ export const DRUGS = [
       { label: 'ClinicalTrials.gov NCT05552326', url: 'https://clinicaltrials.gov/study/NCT05552326' },
     ],
   },
+  {
+    id: 'd32', name: 'VERVE-102', nameEn: 'VERVE-102', target: 'PCSK9（基因）',
+    tech: '基因编辑', stage: '早期在研', category: '降脂',
+    mechanism: '体内腺嘌呤碱基编辑技术：编码腺嘌呤碱基编辑器的 mRNA 与靶向 PCSK9 的向导 RNA 包载于 GalNAc 脂质纳米粒中，单次静脉给药后永久性失活肝脏 PCSK9 基因。',
+    indication: '杂合子家族性高胆固醇血症或早发冠心病（探索性适应症）。',
+    endpoint: 'I期 Heart-2 试验（35 人）：最高剂量组 PCSK9 降幅 88%、LDL-C 降幅 62%（绝对值 -78 mg/dL）；15 名随访 ≥1 年的受试者降幅持续；无剂量限制性毒性。尚无心血管结局数据。',
+    source: 'Vafai 等，NEJM 2026；ClinicalTrials.gov NCT06164730',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/1/1e/DsDNA_break_repair_and_CRISPR-based_genome_editing.svg',
+    imageCaption: '基因编辑（CRISPR）机制示意（非本产品实物）',
+    imageCredit: 'Wikimedia Commons',
+    sourceLinks: [
+      { label: 'Heart-2（NEJM 2026）', url: 'https://www.nejm.org/doi/abs/10.1056/NEJMoa2601283' },
+      { label: 'ClinicalTrials.gov NCT06164730', url: 'https://clinicaltrials.gov/study/NCT06164730' },
+    ],
+  },
 ];
 
-// ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-01） ----------------
+// ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
   {
@@ -719,6 +735,17 @@ export const RADAR_EVENTS = [
       { label: 'ClinicalTrials.gov NCT05952856', url: 'https://clinicaltrials.gov/study/NCT05952856' },
     ],
     drug: 'Enlicitide', target: 'PCSK9', tech: '口服小分子', stage: '已上市',
+  },
+  {
+    id: 'e33', date: '2026-05-25', type: '结果公布', level: '重要',
+    title: 'VERVE-102 基因编辑疗法 I 期结果发表于 NEJM：单次给药降 LDL-C 最高 62%，效果持续一年以上',
+    summary: 'Verve Therapeutics（礼来旗下）的体内碱基编辑疗法 VERVE-102 I 期 Heart-2 试验中期结果发表于《新英格兰医学杂志》：35 名杂合子家族性高胆固醇血症或早发冠心病成人接受单次静脉输注，六个剂量组（0.3–1.0 mg/kg）中 PCSK9 降幅呈剂量依赖性，最高剂量组降幅 88%，LDL-C 降幅 62%（绝对值下降 78 mg/dL）；15 名随访至少 1 年的受试者降幅持续，无剂量限制性毒性，未出现治疗相关的血小板减少或主要心血管事件。这是首个在人体证实持久降脂效果的体内基因编辑疗法，但样本仅 35 人、随访最长 18 个月，尚无心血管结局数据，长期安全性与脱靶效应需 15 年随访验证。',
+    source: 'Vafai 等，NEJM（2026-05-25）；ClinicalTrials.gov NCT06164730',
+    sourceLinks: [
+      { label: 'Heart-2（NEJM 2026）', url: 'https://www.nejm.org/doi/abs/10.1056/NEJMoa2601283' },
+      { label: 'ClinicalTrials.gov NCT06164730', url: 'https://clinicaltrials.gov/study/NCT06164730' },
+    ],
+    drug: 'VERVE-102', target: 'PCSK9（基因）', tech: '基因编辑', stage: '早期在研',
   },
   {
     id: 'e15', date: '2026-05-15', type: '获批', level: '重大',
@@ -963,6 +990,11 @@ export const TRIALS = [
       { label: 'AJMC 报道（2026-11-02）', url: 'https://www.ajmc.com/view/enlicitide-ldl-c-lowering-holds-across-risk-levels-up-to-2-years' },
       { label: 'ClinicalTrials.gov NCT06492291', url: 'https://clinicaltrials.gov/study/NCT06492291' },
     ], },
+  { id: 't25', trial: 'Heart-2', drug: 'VERVE-102', phase: 'I期', indication: '杂合子家族性高胆固醇血症或早发冠心病', endpoint: 'PCSK9 与 LDL-C 变化及安全性', status: '进行中（中期结果已公布）', result: '35 人：最高剂量组 PCSK9 -88%、LDL-C -62%（绝对值 -78 mg/dL）；15 人随访 ≥1 年降幅持续；无剂量限制性毒性（NEJM 2026-05-25）', nct: 'NCT06164730', changeLog: '2026-05-25 I期中期结果发表于 NEJM：单次给药后 LDL-C 降幅最高 62%，随访 ≥1 年效果持续；15 年长期随访进行中。',
+    sourceLinks: [
+      { label: 'Heart-2（NEJM 2026）', url: 'https://www.nejm.org/doi/abs/10.1056/NEJMoa2601283' },
+      { label: 'ClinicalTrials.gov NCT06164730', url: 'https://clinicaltrials.gov/study/NCT06164730' },
+    ], },
 ];
 
 // ---------------- 医学证据分析 ----------------
@@ -1019,6 +1051,10 @@ export const EVIDENCE_LDL = [
   { drug: 'Obicetrapib（Ubeslo）', result: 'LDL-C 降幅约 40%', note: '已在欧盟（2026-09-21）与英国（2026-11-26）获批上市；III期结局试验 PREVAIL 进行中', source: 'BROOKLYN / BROADWAY',
     sourceLinks: [
       { label: 'BROOKLYN（Nat Med 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/41760952/' },
+    ], },
+  { drug: 'VERVE-102（基因编辑）', result: 'LDL-C 降幅最高 62%（I期，最高剂量组）', note: '单次给药，效果持续 ≥1 年；尚无心血管结局数据', source: 'Heart-2（NEJM 2026）',
+    sourceLinks: [
+      { label: 'Heart-2（NEJM 2026）', url: 'https://www.nejm.org/doi/abs/10.1056/NEJMoa2601283' },
     ], },
 ];
 
