@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-04';
+export const DATA_AS_OF = '2026-12-05';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -509,11 +509,33 @@ export const DRUGS = [
       { label: 'ClinicalTrials.gov NCT06164730', url: 'https://clinicaltrials.gov/study/NCT06164730' },
     ],
   },
+  {
+    id: 'd33', name: '莱达西贝普', nameEn: 'Lerodalcibep（LEROCHOL®，乐瑞泊®）', target: 'PCSK9',
+    tech: '融合蛋白', stage: '已上市', category: '降脂',
+    mechanism: '第三代 PCSK9 抑制剂：由 PCSK9 结合域（Adnectin）与人血清白蛋白（HSA）组成的重组融合蛋白，以皮摩尔级亲和力结合 PCSK9，阻止其降解肝细胞 LDL 受体，从而加速 LDL-C 清除；作用原理与 PCSK9 单克隆抗体相同。',
+    indication: '成人高胆固醇血症（含杂合子型家族性高胆固醇血症 HeFH），作为饮食与运动的辅助降低 LDL-C。',
+    endpoint: '全球及中国临床研究显示 LDL-C 降幅持续 ≥60%，安全性与耐受性良好；自动注射器子研究中，最多 12 剂每月一次给药后，末次访视 LDL-C 较原始基线平均降低 65.4%。尚无心血管结局数据。',
+    source: '云顶新耀公告（2026-12-04）；美国 FDA 批准（2025-12-12）',
+    sourceLinks: [
+      { label: '云顶新耀公告（2026-12-04）· 官网', url: 'https://www.everestmedicines.com/news/everest-medicines-announces-china-nmpa/0e0bb668-6f7b-4ca7-bff3-20fe380ed3af' },
+      { label: 'Lerodalcibep · PubMed检索', url: 'https://pubmed.ncbi.nlm.nih.gov/?term=lerodalcibep' },
+    ],
+  },
 ];
 
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
+  {
+    id: 'e34', date: '2026-12-04', type: '试验推进', level: '一般',
+    title: 'Lerodalcibep（乐瑞泊®）预充式自动注射器上市申请获中国 NMPA 受理',
+    summary: '云顶新耀宣布，中国 NMPA 已受理第三代 PCSK9 抑制剂 lerodalcibep（商品名 LEROCHOL®，乐瑞泊®）预充式自动注射器的生物制品上市许可申请（BLA），用于成人高胆固醇血症（含杂合子型家族性高胆固醇血症 HeFH），作为饮食与运动的辅助降低 LDL-C。预灌封注射器版 BLA 已于 2026 年 6 月获 NMPA 受理，本次申报旨在增加自动注射器给药选择。Lerodalcibep 为每月一次 300 mg 皮下注射，可在 25°C 以下室温保存最长 3 个月；全球及中国临床研究显示 LDL-C 降幅持续 ≥60%，自动注射器子研究中最多 12 剂后末次访视 LDL-C 较原始基线平均降低 65.4%。该药已于 2025 年 12 月 12 日获美国 FDA 批准，自动注射器于 2026 年 8 月获 FDA 批准；欧洲与中国审评进行中。受理进入审评不等于获批。',
+    source: '云顶新耀公告（2026-12-04）',
+    sourceLinks: [
+      { label: '云顶新耀公告（2026-12-04）· 官网', url: 'https://www.everestmedicines.com/news/everest-medicines-announces-china-nmpa/0e0bb668-6f7b-4ca7-bff3-20fe380ed3af' },
+    ],
+    drug: 'Lerodalcibep', target: 'PCSK9', tech: '融合蛋白', stage: '已上市',
+  },
   {
     id: 'e31', date: '2026-11-30', type: '获批', level: '一般',
     title: '美敦力 Symplicity Spyral+ 获 FDA 批准：首款桡动脉入路肾去神经术导管',
@@ -1055,6 +1077,10 @@ export const EVIDENCE_LDL = [
   { drug: 'VERVE-102（基因编辑）', result: 'LDL-C 降幅最高 62%（I期，最高剂量组）', note: '单次给药，效果持续 ≥1 年；尚无心血管结局数据', source: 'Heart-2（NEJM 2026）',
     sourceLinks: [
       { label: 'Heart-2（NEJM 2026）', url: 'https://www.nejm.org/doi/abs/10.1056/NEJMoa2601283' },
+    ], },
+  { drug: '莱达西贝普（LEROCHOL®）', result: 'LDL-C 降幅持续 ≥60%', note: '每月一次皮下注射，可室温保存 3 个月；美国已上市（2025-12-12），中国审评中；尚无心血管结局数据', source: '云顶新耀公告（2026-12-04）',
+    sourceLinks: [
+      { label: '云顶新耀公告（2026-12-04）· 官网', url: 'https://www.everestmedicines.com/news/everest-medicines-announces-china-nmpa/0e0bb668-6f7b-4ca7-bff3-20fe380ed3af' },
     ], },
 ];
 
