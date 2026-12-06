@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-05';
+export const DATA_AS_OF = '2026-12-06';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -535,6 +535,26 @@ export const RADAR_EVENTS = [
       { label: '云顶新耀公告（2026-12-04）· 官网', url: 'https://www.everestmedicines.com/news/everest-medicines-announces-china-nmpa/0e0bb668-6f7b-4ca7-bff3-20fe380ed3af' },
     ],
     drug: 'Lerodalcibep', target: 'PCSK9', tech: '融合蛋白', stage: '已上市',
+  },
+  {
+    id: 'e35', date: '2026-12-04', type: '获批', level: '一般',
+    title: '贝派地酸/依折麦布复方 NEXLIZET 获加拿大卫生部批准',
+    summary: 'HLS Therapeutics 宣布，加拿大卫生部已发出合规通知（Notice of Compliance），批准 NEXLIZET（贝派地酸加依折麦布，每日一次单片复方）在加拿大上市，获批两个适应证：作为饮食辅助降低高脂血症成人 LDL-C，以及降低心血管事件风险升高成人的主要不良心血管事件（心血管死亡、心梗、卒中或冠脉血运重建）风险。两种适应证均可与他汀联用（可耐受时），或在不能服用他汀者中单药使用，可联用或不联用 PCSK9 抑制剂。III期试验中，在最大耐受他汀治疗的高危患者中，该复方较安慰剂降低 LDL-C 约 38%。加拿大商业上市计划于 2027 年上半年启动。',
+    source: 'HLS Therapeutics 公告（2026-12-04）· CNW',
+    sourceLinks: [
+      { label: 'HLS Therapeutics 公告（2026-12-04）· CNW', url: 'https://stockhouse.com/news/press-releases/2026/12/04/hls-therapeutics-announces-health-canada-approval-of-nexlizet-xae-for-the' },
+    ],
+    drug: '贝派地酸', target: 'ACL', tech: '小分子', stage: '已上市',
+  },
+  {
+    id: 'e36', date: '2026-12-01', type: '指南更新', level: '重要',
+    title: 'ACC 发布 2026 年难治性高血压专家共识决策路径（ECDP）',
+    summary: '美国心脏病学会（ACC）发布 2026 年专家共识决策路径（Expert Consensus Decision Pathway，ECDP）《Optimizing Blood Pressure Care in Patients With Resistant Hypertension》，填补 2025 年 AHA/ACC 多学会高血压指南未覆盖的落地实施空白。文件由 Leslie L. Davis 任主席、Eugene Yang 任副主席，提出五问框架：如何在不同场景准确一致地测量血压；如何定义、诊断与鉴别难治性高血压；非药物、药物与器械治疗的阶梯方案；照护团队如何演进以管理复杂患者；新技术在血压管理中的角色。文件强调按血压阈值与患者反应及时升级治疗，通过简化方案、单片复方与团队照护应对治疗惰性与用药不依从，并涵盖社会障碍、多学科协作、共同决策，以及肾去神经术、可穿戴设备与远程监测等新兴选项。全文刊于 JACC。',
+    source: 'ACC 官网临床指导更新（2026-12-01）',
+    sourceLinks: [
+      { label: 'ACC 官网（2026-12-01）', url: 'https://www.acc.org/latest-in-cardiology/articles/2026/12/01/01/new-in-clinical-guidance' },
+    ],
+    drug: '难治性高血压管理', target: '血压管理', tech: '指南', stage: '已发布',
   },
   {
     id: 'e31', date: '2026-11-30', type: '获批', level: '一般',
