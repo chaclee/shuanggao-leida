@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-06';
+export const DATA_AS_OF = '2026-12-07';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -421,14 +421,15 @@ export const DRUGS = [
     tech: 'siRNA', stage: 'III期进行中', category: '降压',
     mechanism: 'GalNAc 偶联 siRNA，沉默肝脏血管紧张素原的 mRNA，从源头减少肾素-血管紧张素系统底物；单次注射作用持续数月。',
     indication: '轻中度及未控制高血压（在研适应症）。',
-    endpoint: 'KARDIA-1 II期：300 mg 组 3 个月 24 小时动态收缩压安慰剂校正下降 16.7 mmHg（150 mg 组 -14.1，600 mg 组 -15.7），效果持续至 6 个月，血清血管紧张素原下降超过 90%；III期 ZENITH 结局试验 2025 年 8 月启动，约 11,000 人，尚未公布关键结果。',
-    source: 'KARDIA-1 试验（JAMA 2024）；Alnylam / Roche 公告（2025-08）',
+    endpoint: 'KARDIA-1 II期：300 mg 组 3 个月 24 小时动态收缩压安慰剂校正下降 16.7 mmHg（150 mg 组 -14.1，600 mg 组 -15.7），效果持续至 6 个月，血清血管紧张素原下降超过 90%；KARDIA-3 II期（高危人群加用）：300 mg 组 3 个月诊室收缩压安慰剂校正下降 5.0 mmHg，但因多重性校正未达到预设统计学显著性，联用利尿剂且基线收缩压 ≥140 mmHg 的亚组下降 9.2 mmHg；III期 ZENITH 结局试验 2025 年 8 月启动，约 11,000 人，尚未公布关键结果。',
+    source: 'KARDIA-1 试验（JAMA 2024）；KARDIA-3 试验（ESC 2025）；Alnylam / Roche 公告（2025-08）',
     image: 'https://upload.wikimedia.org/wikipedia/commons/e/e7/Zilebesiran_structure.svg',
     imageCaption: '化学结构式',
     imageCredit: 'Wikimedia Commons',
     sourceLinks: [
       { label: 'KARDIA-1（JAMA 2024）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/38363577/' },
-      { label: 'Roche / Alnylam 公告（2025-08）', url: 'https://www.roche.com/media/releases/med-cor-2025-08-30' },
+      { label: 'KARDIA-3（ESC 2025）· Roche / Alnylam 公告', url: 'https://www.roche.com/media/releases/med-cor-2025-08-30' },
+      { label: 'ClinicalTrials.gov NCT06272487', url: 'https://clinicaltrials.gov/study/NCT06272487' },
     ],
   },
   {
@@ -813,6 +814,18 @@ export const RADAR_EVENTS = [
     drug: 'Baxdrostat', target: 'CYP11B2', tech: '小分子', stage: '已上市',
   },
   {
+    id: 'e37', date: '2025-08-30', type: '失败/未达终点', level: '重要',
+    title: 'Zilebesiran KARDIA-3 II期试验未达到预设统计学显著性：高危人群加用降压有限，利尿剂亚组获益更明显',
+    summary: 'Roche 与 Alnylam 在 ESC 2025 年会 late-breaker 专场公布 KARDIA-3 II期结果：270 名未控制高血压合并心血管疾病或高危的患者（A 队列，eGFR ≥45）在 2–4 种背景降压药基础上加用 zilebesiran，300 mg 组 3 个月时诊室收缩压安慰剂校正下降 5.0 mmHg（P=0.0431），600 mg 组下降 3.3 mmHg（P=0.1830）；因多重性校正，试验整体未达到预设的统计学显著性标准。基线收缩压 ≥140 mmHg 且联用利尿剂的患者 3 个月时安慰剂校正下降 9.2 mmHg，6 个月时下降 8.3 mmHg；2026 年 12 月 Duke 临床研究所公布的事后分析进一步显示，该亚组日间动态收缩压下降 7.9 mmHg、夜间下降 8.6 mmHg。安全性良好，90% 以上患者联用 ACEI 或 ARB。这一结果直接决定了 III期 ZENITH 结局试验的人群与方案：以 300 mg 每半年一次、联用利尿剂为背景的患者为主。',
+    source: 'Roche / Alnylam 公告（2025-08-30）；ClinicalTrials.gov NCT06272487；Alnylam KARDIA-3 资料页；Duke 临床研究所事后分析（2026-12-02）',
+    sourceLinks: [
+      { label: 'Roche / Alnylam 公告（2025-08-30）', url: 'https://www.roche.com/media/releases/med-cor-2025-08-30' },
+      { label: 'ClinicalTrials.gov NCT06272487', url: 'https://clinicaltrials.gov/study/NCT06272487' },
+      { label: 'Alnylam KARDIA-3 资料页', url: 'https://www.rnaiscience.com/zilebesiran-kardia-3-study' },
+    ],
+    drug: 'Zilebesiran', target: 'AGT', tech: 'siRNA', stage: 'III期进行中',
+  },
+  {
     id: 'e4', date: '2025-08-30', type: '结果公布', level: '重大',
     title: 'BaxHTN III期结果在 ESC 大会公布并发表于 NEJM',
     summary: '796 名未控制或难治性高血压患者随机接受 baxdrostat 1 mg、2 mg 或安慰剂，12 周时 2 mg 组诊室收缩压较基线下降 15.7 mmHg，安慰剂校正下降 9.8 mmHg；1 mg 组安慰剂校正下降 8.7 mmHg。两剂量均达到主要终点与全部次要终点。主要安全性关注点为高钾血症（2 mg 组血钾 > 6.0 mmol/L 占 3.0%，安慰剂组 0.4%）。',
@@ -963,6 +976,11 @@ export const TRIALS = [
      sourceLinks: [
       { label: 'KARDIA-2（JAMA 2025）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/40434761/' },
     ], },
+  { id: 't26', trial: 'KARDIA-3', drug: 'Zilebesiran', phase: 'II期', indication: '未控制高血压合并心血管疾病或高危（加用治疗）', endpoint: '3 个月诊室收缩压变化', status: '已完成（结果已公布）', result: '300 mg 组安慰剂校正 -5.0 mmHg（P=0.0431），600 mg 组 -3.3 mmHg（P=0.1830）；因多重性校正未达到预设统计学显著性；利尿剂亚组（基线 SBP ≥140 mmHg）-9.2 mmHg（ESC 2025）', nct: 'NCT06272487', changeLog: '2025-08-30 ESC 2025 年会 late-breaker 公布结果 → 未达到预设统计学显著性，但确定了 ZENITH III期试验的人群与方案（300 mg、联用利尿剂背景）。',
+     sourceLinks: [
+      { label: 'KARDIA-3（ESC 2025）· Roche / Alnylam 公告', url: 'https://www.roche.com/media/releases/med-cor-2025-08-30' },
+      { label: 'ClinicalTrials.gov NCT06272487', url: 'https://clinicaltrials.gov/study/NCT06272487' },
+    ], },
   { id: 't6', trial: 'ZENITH', drug: 'Zilebesiran', phase: 'III期', indication: '未控制高血压合并心血管疾病或高危', endpoint: '主要心血管事件（MACE）', status: '进行中', result: '在研中，尚未公布关键结果', nct: '', changeLog: '2025-08 启动，计划入组约 11,000 人，覆盖约 35 个国家。',
      sourceLinks: [
       { label: 'Roche / Alnylam 公告（2025-08-30）', url: 'https://www.roche.com/media/releases/med-cor-2025-08-30' },
@@ -1048,6 +1066,11 @@ export const EVIDENCE_SBP = [
   { drug: 'Zilebesiran 300 mg（KARDIA-1）', population: '轻中度高血压', result: '安慰剂校正 -16.7 mmHg（3 个月 24 h 动态 SBP）', type: '替代终点', source: 'JAMA 2024',
     sourceLinks: [
       { label: 'KARDIA-1（JAMA 2024）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/38363577/' },
+    ], },
+  { drug: 'Zilebesiran 300 mg（KARDIA-3）', population: '未控制高血压合并心血管疾病或高危（加用）', result: '安慰剂校正 -5.0 mmHg（3 个月诊室 SBP）；因多重性校正未达到预设统计学显著性', type: '替代终点', source: 'Roche / Alnylam 公告（2025-08-30）',
+    sourceLinks: [
+      { label: 'KARDIA-3（ESC 2025）· Roche / Alnylam 公告', url: 'https://www.roche.com/media/releases/med-cor-2025-08-30' },
+      { label: 'ClinicalTrials.gov NCT06272487', url: 'https://clinicaltrials.gov/study/NCT06272487' },
     ], },
   { drug: 'Aprocitentan（PRECISION）', population: '难治性高血压', result: '安慰剂校正约 -3.8 mmHg（4 周诊室 SBP）', type: '替代终点', source: 'Lancet 2022',
     sourceLinks: [
