@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-07';
+export const DATA_AS_OF = '2026-12-09';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -77,8 +77,8 @@ export const DRUGS = [
     tech: '单克隆抗体', stage: '已上市', category: '降脂',
     mechanism: '单克隆抗体结合 PCSK9，阻止其降解 LDL 受体，肝细胞 LDL 受体增多，LDL-C 清除加快。',
     indication: '家族性高胆固醇血症、已确诊动脉粥样硬化性心血管疾病且 LDL-C 未达标者；2026-10-09 起 FDA 适应证扩大至无心梗/卒中史但风险增加的成人一级预防。',
-    endpoint: 'LDL-C 降幅约 59%；FOURIER 试验：主要心血管事件 HR 0.85；VESALIUS-CV 试验（12,257 名无心梗/卒中史高危患者）：三组分 MACE HR 0.75，四组分 MACE HR 0.81。',
-    source: 'FOURIER 试验（NEJM 2017）；VESALIUS-CV 试验（NEJM 2026）；FDA 补充批准函（2026-10-09）；药品说明书',
+    endpoint: 'LDL-C 降幅约 59%；FOURIER 试验：主要心血管事件 HR 0.85；VESALIUS-CV 试验（12,257 名无心梗/卒中史高危患者）：三组分 MACE HR 0.75，四组分 MACE HR 0.81。AHA 2026 年会预设分析：慢性肾病亚组（2,140 人）三组分 MACE HR 0.61，首次卒中风险降低 24%。',
+    source: 'FOURIER 试验（NEJM 2017）；VESALIUS-CV 试验（NEJM 2026）；FDA 补充批准函（2026-10-09）；AHA 2026 年会预设分析（摘要 14174、MDP0854）；药品说明书',
     image: 'https://upload.wikimedia.org/wikipedia/commons/1/18/Antibody_IgG1_structure.png',
     imageCaption: '单克隆抗体（IgG1）结构示意（非本产品实物）',
     imageCredit: 'Wikimedia Commons',
@@ -522,6 +522,19 @@ export const DRUGS = [
       { label: 'Lerodalcibep · PubMed检索', url: 'https://pubmed.ncbi.nlm.nih.gov/?term=lerodalcibep' },
     ],
   },
+  {
+    id: 'd34', name: 'ARO-DIMER-PA', nameEn: 'ARO-DIMER-PA', target: 'PCSK9 + APOC3',
+    tech: 'siRNA', stage: '早期在研', category: '降脂',
+    mechanism: '双功能 siRNA：单个 RNAi 分子同时沉默肝脏 PCSK9 与 APOC3 两个基因的 mRNA，既减少 PCSK9 合成（增加肝细胞表面 LDL 受体、加速 LDL-C 清除），又减少 APOC3 生成（加速富含甘油三酯脂蛋白的清除）；为首个进入临床的双基因沉默 RNAi 候选药物。',
+    indication: '混合型高脂血症（LDL-C 与甘油三酯同时升高），以降低动脉粥样硬化性心血管疾病风险（在研适应症）。',
+    endpoint: 'I/IIa 期 ARO-DIMER-PA-1001 单剂量递增部分（31 人，AHA 2026）：单次给药后 PCSK9 平均下降 50%–89%、APOC3 下降 43%–95%；LDL-C 平均下降 26%–65%，甘油三酯中位下降 56%–78%；ApoB 下降 32%–66%，残余胆固醇下降 52%–73%。总体耐受良好，未报告严重不良事件，最常见不良事件为注射部位红斑；最高剂量 400 mg 组不良事件较多。多剂量递增部分进行中，尚无心血管结局数据。',
+    source: 'Cleveland Clinic ConsultQD（AHA 2026 年会）；Arrowhead 公告；ClinicalTrials.gov NCT07223658',
+    sourceLinks: [
+      { label: 'Cleveland Clinic ConsultQD（AHA 2026）', url: 'https://consultqd.clevelandclinic.org/one-sirna-can-lower-both-ldl-c-and-triglycerides' },
+      { label: 'Arrowhead 公告 · BusinessWire', url: 'https://www.businesswire.com/news/home/20260127479152/en/' },
+      { label: 'ClinicalTrials.gov NCT07223658', url: 'https://clinicaltrials.gov/study/NCT07223658' },
+    ],
+  },
 ];
 
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
@@ -690,6 +703,17 @@ export const RADAR_EVENTS = [
     drug: 'Pelacarsen', target: 'Lp(a)', tech: '反义寡核苷酸', stage: 'III期完成',
   },
   {
+    id: 'e38', date: '2026-11-07', type: '结果公布', level: '重要',
+    title: 'ARO-DIMER-PA 双靶点 siRNA I 期结果在 AHA 2026 公布：单次给药 LDL-C 降幅最高 65%、甘油三酯降幅最高 78%',
+    summary: '克利夫兰诊所与 Arrowhead 在 AHA 2026 年会 late-breaker 专场公布首个双功能 siRNA 疗法 ARO-DIMER-PA 的首次人体试验结果：I/IIa 期 ARO-DIMER-PA-1001 单剂量递增部分（31 名混合型高脂血症成人，甘油三酯 150–499 mg/dL）中，单次皮下注射 25–400 mg 后，PCSK9 平均下降 50%–89%、APOC3 下降 43%–95%，LDL-C 平均下降 26%–65%，甘油三酯中位下降 56%–78%，ApoB 下降 32%–66%、残余胆固醇下降 52%–73%。这是首次有单个 siRNA 分子同时沉默 PCSK9 与 APOC3 两个基因的临床数据，现有 siRNA 降脂药各只针对其中一个靶点。总体耐受良好，未报告严重不良事件，最常见不良事件为注射部位红斑；最高剂量 400 mg 组不良事件较多。多剂量递增部分正在进行中，以确定关键试验的给药剂量与间隔；尚无心血管结局数据。',
+    source: 'Cleveland Clinic ConsultQD（AHA 2026 年会）；Arrowhead 公告；ClinicalTrials.gov NCT07223658',
+    sourceLinks: [
+      { label: 'Cleveland Clinic ConsultQD（AHA 2026）', url: 'https://consultqd.clevelandclinic.org/one-sirna-can-lower-both-ldl-c-and-triglycerides' },
+      { label: 'ClinicalTrials.gov NCT07223658', url: 'https://clinicaltrials.gov/study/NCT07223658' },
+    ],
+    drug: 'ARO-DIMER-PA', target: 'PCSK9 + APOC3', tech: 'siRNA', stage: '早期在研',
+  },
+  {
     id: 'e23', date: '2026-11-06', type: '结果公布', level: '重要',
     title: 'Baxdrostat 延长治疗后停药仍持续缓解：14 例原发性醛固酮增多症患者随访两年血压仍低',
     summary: '《新英格兰医学杂志》发表通讯：14 例原发性醛固酮增多症患者在美国 8 个中心接受醛固酮合成酶抑制剂 baxdrostat 延长治疗（6–12 个月）后停药，随访最长 2 年，醛固酮过量分泌的主要标志物仍比治疗前低 99%，收缩压平均低 25 mmHg，近四分之一的患者停用全部降压药且血压恢复正常。作者提示，延长抑制醛固酮合成可能通过清除过度分泌醛固酮的肾上腺细胞实现持续缓解，但这只是机制假说，尚未证实。本研究为小样本观察性随访，非随机对照试验，作者本人也强调结论需谨慎；更大规模的前瞻性 ELIXIR 试验正在开展，以验证有限疗程能否带来持久缓解。',
@@ -737,12 +761,13 @@ export const RADAR_EVENTS = [
   {
     id: 'e28', date: '2026-10-09', type: '获批', level: '重大',
     title: '依洛尤单抗（Repatha）获 FDA 扩大适应证：首次覆盖无心梗/卒中史的高危人群一级预防',
-    summary: '美国 FDA 批准依洛尤单抗（Repatha）的补充生物制品许可申请，将降低主要心血管事件风险的适应证扩大至“风险增加的成人”，不再限于已有心梗或卒中史者。依据为 III期 VESALIUS-CV 试验（12,257 名动脉粥样硬化或高危糖尿病患者，均无心梗/卒中史，LDL-C ≥90 mg/dL，中位随访 4.6 年）：三组分主要终点（冠心病死亡、心梗、缺血性卒中）5 年发生率 6.2% vs 8.0%，HR 0.75（95% CI 0.65–0.86）；四组分终点（加缺血驱动的动脉血运重建）HR 0.81。这是首个在无事件史高危人群中证实心血管结局获益的 PCSK9 抑制剂试验。AHA 2026 年会同期公布的预设分析显示，首次卒中风险降低 24%。',
-    source: 'FDA 补充批准函（BLA 125522/S-047，2026-10-09）；VESALIUS-CV 试验（NEJM 2026）',
+    summary: '美国 FDA 批准依洛尤单抗（Repatha）的补充生物制品许可申请，将降低主要心血管事件风险的适应证扩大至“风险增加的成人”，不再限于已有心梗或卒中史者。依据为 III期 VESALIUS-CV 试验（12,257 名动脉粥样硬化或高危糖尿病患者，均无心梗/卒中史，LDL-C ≥90 mg/dL，中位随访 4.6 年）：三组分主要终点（冠心病死亡、心梗、缺血性卒中）5 年发生率 6.2% vs 8.0%，HR 0.75（95% CI 0.65–0.86）；四组分终点（加缺血驱动的动脉血运重建）HR 0.81。这是首个在无事件史高危人群中证实心血管结局获益的 PCSK9 抑制剂试验。AHA 2026 年会同期公布的预设分析显示，首次卒中风险降低 24%。同期公布的慢性肾病亚组预设分析（2,140 人，占 17.5%）：三组分 MACE HR 0.61（95% CI 0.46–0.81），四组分 MACE HR 0.77；5 年全因死亡率 12.0% 对 16.7%（HR 0.71）。',
+    source: 'FDA 补充批准函（BLA 125522/S-047，2026-10-09）；VESALIUS-CV 试验（NEJM 2026）；AHA 2026 年会预设分析（摘要 14174、MDP0854）',
     sourceLinks: [
       { label: 'FDA 补充批准函（2026-10-09）', url: 'https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125522Orig1s047ltr.pdf' },
       { label: 'VESALIUS-CV（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/41211925/' },
       { label: 'ClinicalTrials.gov NCT03872401', url: 'https://clinicaltrials.gov/study/NCT03872401' },
+      { label: 'VESALIUS-CV 预设分析（AHA 2026）· Pharmacy Times（2026-12-08）', url: 'https://www.pharmacytimes.com/view/evolocumab-cuts-first-cv-events-stroke-in-vesalius-cv-analyses' },
     ],
     drug: '依洛尤单抗', target: 'PCSK9', tech: '单克隆抗体', stage: '已上市',
   },
@@ -1003,10 +1028,11 @@ export const TRIALS = [
      sourceLinks: [
       { label: 'FOURIER（NEJM 2017）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/28304224/' },
     ], },
-  { id: 't21', trial: 'VESALIUS-CV', drug: '依洛尤单抗', phase: 'III期', indication: '动脉粥样硬化或高危糖尿病、无心梗/卒中史', endpoint: '主要心血管事件（MACE）', status: '已完成（结果已公布）', result: '三组分 MACE HR 0.75（6.2% vs 8.0%，5 年），四组分 MACE HR 0.81（NEJM 2026）；2026-10-09 FDA 扩大适应证至一级预防', nct: 'NCT03872401', changeLog: '2025-11 AHA 2025 年会公布主要结果并发表于 NEJM → 2026-10-09 FDA 批准扩大适应证至无心梗/卒中史的高危成人。',
+  { id: 't21', trial: 'VESALIUS-CV', drug: '依洛尤单抗', phase: 'III期', indication: '动脉粥样硬化或高危糖尿病、无心梗/卒中史', endpoint: '主要心血管事件（MACE）', status: '已完成（结果已公布）', result: '三组分 MACE HR 0.75（6.2% vs 8.0%，5 年），四组分 MACE HR 0.81（NEJM 2026）；2026-10-09 FDA 扩大适应证至一级预防', nct: 'NCT03872401', changeLog: '2025-11 AHA 2025 年会公布主要结果并发表于 NEJM → 2026-10-09 FDA 批准扩大适应证至无心梗/卒中史的高危成人 → 2026-11 AHA 2026 年会公布慢性肾病亚组与首次卒中预设分析。',
      sourceLinks: [
       { label: 'VESALIUS-CV（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/41211925/' },
       { label: 'ClinicalTrials.gov NCT03872401', url: 'https://clinicaltrials.gov/study/NCT03872401' },
+      { label: 'VESALIUS-CV 预设分析（AHA 2026）· Pharmacy Times（2026-12-08）', url: 'https://www.pharmacytimes.com/view/evolocumab-cuts-first-cv-events-stroke-in-vesalius-cv-analyses' },
     ], },
   { id: 't22', trial: 'CORE / CORE2', drug: 'Olezarsen', phase: 'III期', indication: '重度高甘油三酯血症', endpoint: '6 个月空腹甘油三酯较基线变化', status: '已完成（结果已公布）', result: '6 个月甘油三酯安慰剂校正降幅 -49.2 至 -72.2 个百分点；急性胰腺炎率比 0.15（NEJM 2026）；2026-11-17 获欧盟批准用于空腹甘油三酯 ≥880 mg/dL 成人', nct: 'NCT05079919 / NCT05552326', changeLog: '2025-11 AHA 2025 年会公布结果并发表于 NEJM → 2026-06 获美国 FDA 批准（甘油三酯 ≥500 mg/dL）→ 2026-11-17 获欧盟批准（甘油三酯 ≥880 mg/dL）。',
      sourceLinks: [
@@ -1054,6 +1080,11 @@ export const TRIALS = [
     sourceLinks: [
       { label: 'Heart-2（NEJM 2026）', url: 'https://www.nejm.org/doi/abs/10.1056/NEJMoa2601283' },
       { label: 'ClinicalTrials.gov NCT06164730', url: 'https://clinicaltrials.gov/study/NCT06164730' },
+    ], },
+  { id: 't27', trial: 'ARO-DIMER-PA-1001', drug: 'ARO-DIMER-PA', phase: 'I/IIa 期', indication: '混合型高脂血症', endpoint: '安全性、耐受性及 LDL-C 与甘油三酯变化', status: '进行中（单剂量部分结果已公布）', result: '单剂量递增部分（31 人）：LDL-C -26% 至 -65%，甘油三酯 -56% 至 -78%（AHA 2026）；多剂量递增部分进行中', nct: 'NCT07223658', changeLog: '2026-11-07 AHA 2026 年会 late-breaker 公布单剂量递增部分结果 → 多剂量递增部分进行中，以确定关键试验剂量。',
+    sourceLinks: [
+      { label: 'Cleveland Clinic ConsultQD（AHA 2026）', url: 'https://consultqd.clevelandclinic.org/one-sirna-can-lower-both-ldl-c-and-triglycerides' },
+      { label: 'ClinicalTrials.gov NCT07223658', url: 'https://clinicaltrials.gov/study/NCT07223658' },
     ], },
 ];
 
@@ -1124,6 +1155,10 @@ export const EVIDENCE_LDL = [
   { drug: '莱达西贝普（LEROCHOL®）', result: 'LDL-C 降幅持续 ≥60%', note: '每月一次皮下注射，可室温保存 3 个月；美国已上市（2025-12-12），中国审评中；尚无心血管结局数据', source: '云顶新耀公告（2026-12-04）',
     sourceLinks: [
       { label: '云顶新耀公告（2026-12-04）· 官网', url: 'https://www.everestmedicines.com/news/everest-medicines-announces-china-nmpa/0e0bb668-6f7b-4ca7-bff3-20fe380ed3af' },
+    ], },
+  { drug: 'ARO-DIMER-PA（双靶点 siRNA）', result: 'LDL-C 降幅 26%–65%，甘油三酯降幅 56%–78%（I期单剂量）', note: '首个同时沉默 PCSK9 与 APOC3 的 siRNA；多剂量部分进行中，尚无心血管结局数据', source: 'AHA 2026',
+    sourceLinks: [
+      { label: 'Cleveland Clinic ConsultQD（AHA 2026）', url: 'https://consultqd.clevelandclinic.org/one-sirna-can-lower-both-ldl-c-and-triglycerides' },
     ], },
 ];
 
