@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-10';
+export const DATA_AS_OF = '2026-12-12';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -122,9 +122,9 @@ export const DRUGS = [
     id: 'd27', name: 'Enlicitide', nameEn: 'Enlicitide（Lipfendra）', target: 'PCSK9',
     tech: '口服小分子', stage: '已上市', category: '降脂',
     mechanism: '新型大环肽，口服后结合 PCSK9，阻止其与 LDL 受体结合，增加肝细胞表面 LDL 受体数量，加速 LDL-C 清除；每日一次口服，空腹服用、服药后 30 分钟内禁食。',
-    indication: '成人高胆固醇血症（含杂合子家族性高胆固醇血症），作为饮食与运动的辅助治疗。',
+    indication: '成人高胆固醇血症（含杂合子家族性高胆固醇血症），作为饮食与运动的辅助治疗（美国 FDA 2026-07 批准）；欧盟 CHMP 2026-12-10 给出积极意见，建议批准用于原发性高胆固醇血症或混合型血脂异常成人，欧洲委员会最终决定预计在未来两个月内作出。',
     endpoint: 'CORALreef Lipids III期：24 周 LDL-C 较基线下降 57.1%，安慰剂校正降幅 55.8 个百分点（约 56%）；CORALreef HeFH：安慰剂校正降幅约 59%；CORALreef Extension 延长研究（2,774 人，AHA 2026）：LDL-C 降幅持续至 104 周，延长研究第 8 周较原试验基线 -57.5%，因不良事件停药率 1.6%；PREVENT 风险分层分析显示无心血管病史人群各风险组 24 周安慰剂校正降幅 57%–63%。心血管结局试验 CORALreef Outcomes（14,500 余人）进行中，尚未公布关键结果。',
-    source: 'CORALreef Lipids 试验（NEJM 2026），ClinicalTrials.gov NCT05952856；AHA 2026 年会摘要（CORALreef Extension，NCT06492291）；FDA 批准公告（2026-07）',
+    source: 'CORALreef Lipids 试验（NEJM 2026），ClinicalTrials.gov NCT05952856；AHA 2026 年会摘要（CORALreef Extension，NCT06492291）；FDA 批准公告（2026-07）；EMA CHMP 积极意见（2026-12-10）',
     image: 'https://upload.wikimedia.org/wikipedia/commons/1/18/Enlicitide_decanoate.svg',
     imageCaption: '化学结构式（Enlicitide decanoate）',
     imageCredit: 'Wikimedia Commons',
@@ -134,6 +134,7 @@ export const DRUGS = [
       { label: 'ClinicalTrials.gov NCT05952856', url: 'https://clinicaltrials.gov/study/NCT05952856' },
       { label: 'CORALreef Extension（AHA 2026 摘要）· AJMC 报道', url: 'https://www.ajmc.com/view/enlicitide-ldl-c-lowering-holds-across-risk-levels-up-to-2-years' },
       { label: 'ClinicalTrials.gov NCT06492291', url: 'https://clinicaltrials.gov/study/NCT06492291' },
+      { label: 'EMA Lipfendra 药物页（CHMP 积极意见 2026-12-10）', url: 'https://www.ema.europa.eu/en/medicines/human/EPAR/lipfendra' },
     ],
   },
   {
@@ -541,6 +542,29 @@ export const DRUGS = [
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
+  {
+    id: 'e40', date: '2026-12-10', type: '获批', level: '重要',
+    title: 'Enlicitide（Lipfendra）获 EMA 人用药品委员会（CHMP）积极意见：有望成为欧盟首款每日一次口服 PCSK9 抑制剂',
+    summary: '欧洲药品管理局（EMA）人用药品委员会（CHMP）2026 年 12 月 10 日通过积极意见，建议批准默沙东 enlicitide（商品名 Lipfendra，20 mg 薄膜衣片，每日一次口服）上市，作为饮食辅助降低原发性高胆固醇血症（杂合子家族性与非家族性）或混合型血脂异常成人的 LDL-C；适用情形为最大耐受剂量他汀仍未达 LDL-C 目标时与他汀（可加其他降脂药）联用，或他汀不耐受/禁忌者单用或与其他降脂药联用。CHMP 同日还对同成分的重复申请 Secorzio 给出积极意见。意见将提交欧洲委员会作最终上市许可决定，默沙东预计未来两个月内出结果；若获批，Lipfendra 将成为欧盟首款也是唯一一款每日一次口服 PCSK9 抑制剂。积极意见基于 CORALreef 项目三项 III期试验：CORALreef Lipids（2,904 人）24 周 LDL-C 较基线下降 57%、安慰剂组上升 3%；CORALreef HeFH（303 人）下降 58%、安慰剂组上升 3%，安慰剂校正降幅 59.4%；CORALreef AddOn（301 人）第 8 周较基线下降 64.6%，较贝派地酸、依折麦布及两药联用分别多降 56.7、36.0 与 28.1 个百分点。EMA 意见页称常见不良反应为腹泻与头晕（不常见）。该药已于 2026 年 7 月获美国 FDA 批准；心血管结局试验 CORALreef Outcomes（14,500 余人，已完成入组）仍在进行中，尚未公布关键结果。',
+    source: 'EMA Lipfendra 药物页（CHMP 意见 2026-12-10，2026-12-11 首发）；默沙东公告（2026-12-11）',
+    sourceLinks: [
+      { label: 'EMA Lipfendra 药物页（CHMP 积极意见 2026-12-10）', url: 'https://www.ema.europa.eu/en/medicines/human/EPAR/lipfendra' },
+      { label: '默沙东公告（2026-12-11）', url: 'https://www.merck.com/news/merck-receives-positive-eu-chmp-opinion-for-lipfendra-enlicitide-to-reduce-ldl-c-in-adults-with-primary-hypercholesterolemia-or-mixed-dyslipidemia/' },
+      { label: 'EMA CHMP 2026 年 12 月会议要点', url: 'https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026' },
+    ],
+    drug: 'Enlicitide', target: 'PCSK9', tech: '口服小分子', stage: '已上市',
+  },
+  {
+    id: 'e41', date: '2026-12-10', type: '指南更新', level: '重要',
+    title: 'ACC/AHA 发布 2026 年心血管疾病一级预防指南：替代 2019 版，首次纳入儿童青少年预防',
+    summary: '美国心脏病学会（ACC）与美国心脏协会（AHA）2026 年 12 月 10 日在《美国心脏病学会杂志》（JACC）与《循环》（Circulation）同步发布《2026 ACC/AHA 心血管疾病一级预防指南》，替代 2019 版，并获另外 7 个专业学会背书。核心转向是全生命周期预防：首次给出儿童青少年心血管预防指导（早期风险评估、危险因素筛查、高危状态识别与分年龄生活方式建议），并加强 75 岁以上老年人（结合衰弱与预期寿命共同决策）、性别特异性风险因素（所有成人应询问生殖与妊娠史，如子痫前期、妊娠期糖尿病、早产等；围绝经期与绝经期重新评估风险；更年期激素治疗不推荐仅为一级预防）等内容。与双高直接相关的新增或强化建议包括：每周至少 150 分钟中高强度有氧运动之外，新增每周至少 2 天抗阻训练，有助于改善血压与代谢健康；饮酒不应视为护心行为，少量饮酒也会升高血压；首次涉及大麻，建议避免频繁或规律使用；避免所有烟草与尼古丁产品（含电子烟）及二手烟暴露；饮食以蔬菜水果、豆类、坚果、鱼类、不饱和脂肪与少加工食物为主，限制钠与添加糖，可采用得舒（DASH）、地中海等多种模式；风险评估使用 PREVENT 方程估算 10 年与 30 年心血管事件风险，并结合家族史、血脂与生物标志物异常等风险增强因素，必要时以冠状动脉钙化扫描辅助决策；阿司匹林一级预防仍只选择性使用。指南同时把近年高血压、胆固醇/血脂与心肾代谢指南衔接为统一框架。',
+    source: 'AHA / ACC 新闻稿（2026-12-10）；指南全文刊于 JACC 与 Circulation',
+    sourceLinks: [
+      { label: 'AHA / ACC 新闻稿（2026-12-10）', url: 'https://newsroom.heart.org/news/updated-accaha-guideline-emphasizes-primary-prevention-of-heart-disease-stroke-across-the-life-course' },
+      { label: 'AHA 指南要点（Top Things to Know）', url: 'https://professional.heart.org/en/science-news/2026-guideline-on-the-primary-prevention-of-cardiovascular-disease/top-things-to-know' },
+    ],
+    drug: '心血管一级预防', target: '血压 / 血脂管理', tech: '指南', stage: '已发布',
+  },
   {
     id: 'e34', date: '2026-12-04', type: '试验推进', level: '一般',
     title: 'Lerodalcibep（乐瑞泊®）预充式自动注射器上市申请获中国 NMPA 受理',
