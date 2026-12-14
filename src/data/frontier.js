@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-12';
+export const DATA_AS_OF = '2026-12-14';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -537,6 +537,17 @@ export const DRUGS = [
       { label: 'ClinicalTrials.gov NCT07223658', url: 'https://clinicaltrials.gov/study/NCT07223658' },
     ],
   },
+  {
+    id: 'd35', name: 'YKYY029', nameEn: 'YKYY029', target: '血管紧张素原（AGT）',
+    tech: 'siRNA', stage: '早期在研', category: '降压',
+    mechanism: '靶向血管紧张素原（AGT）基因的小干扰 RNA（siRNA）药物：沉默肝脏 AGT mRNA 表达，从上游抑制肾素-血管紧张素-醛固酮系统（RAAS）过度激活；采用悦康自主研发的 siRNA 序列修饰模板，公司享有全球独占权益。与 zilebesiran 同属 AGT 靶向 siRNA 路线。',
+    indication: '高血压（已获中国 NMPA 与美国 FDA 临床试验批准）；慢性肾脏病（2026 年 12 月新增适应症获 NMPA 临床试验批准）。',
+    endpoint: '在研中，尚未公布关键结果。临床前研究显示可高效、持久抑制肝脏 hAGT mRNA 与蛋白水平，显著降低血压与尿白蛋白/肌酐比值，改善模型动物代谢状态并延缓肾病进展；人体安全性与有效性尚需临床试验验证。',
+    source: '悦康药业公告（2026-12-08）',
+    sourceLinks: [
+      { label: '悦康药业公告（2026-12-08）· 新浪财经转载', url: 'https://finance.sina.com.cn/stock/bxjj/2026-12-08/doc-inkcmkmi3016698.shtml' },
+    ],
+  },
 ];
 
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
@@ -564,6 +575,16 @@ export const RADAR_EVENTS = [
       { label: 'AHA 指南要点（Top Things to Know）', url: 'https://professional.heart.org/en/science-news/2026-guideline-on-the-primary-prevention-of-cardiovascular-disease/top-things-to-know' },
     ],
     drug: '心血管一级预防', target: '血压 / 血脂管理', tech: '指南', stage: '已发布',
+  },
+  {
+    id: 'e42', date: '2026-12-08', type: '试验推进', level: '一般',
+    title: '悦康药业 YKYY029（AGT 靶向 siRNA）新增慢性肾脏病适应症获 NMPA 临床试验批准',
+    summary: '悦康药业 2026 年 12 月 8 日公告，子公司北京悦康科创与杭州天龙近日获得国家药品监督管理局（NMPA）核准签发的《药物临床试验批准通知书》，YKYY029 注射液新增用于治疗慢性肾脏病。YKYY029 是自主开发的靶向血管紧张素原（AGT）基因的 siRNA 药物，具有全新序列并采用公司自主研发的 siRNA 序列修饰模板，公司享有全球独占权益；通过从上游抑制 AGT 表达，有望降低 RAAS 过度激活介导的肾脏损伤。临床前研究显示其可高效、持久抑制肝脏 hAGT mRNA 与蛋白水平，显著降低血压与尿白蛋白/肌酐比值；人体安全性与有效性尚需临床试验验证。该药此前已获得 NMPA 与美国 FDA 高血压适应症临床试验批准，本次为适应症拓展；临床试验批准不等于上市批准，尚未公布关键结果。',
+    source: '悦康药业公告（2026-12-08）',
+    sourceLinks: [
+      { label: '悦康药业公告（2026-12-08）· 新浪财经转载', url: 'https://finance.sina.com.cn/stock/bxjj/2026-12-08/doc-inkcmkmi3016698.shtml' },
+    ],
+    drug: 'YKYY029', target: 'AGT', tech: 'siRNA', stage: '早期在研',
   },
   {
     id: 'e34', date: '2026-12-04', type: '试验推进', level: '一般',
