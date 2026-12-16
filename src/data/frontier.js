@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-14';
+export const DATA_AS_OF = '2026-12-16';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -548,11 +548,34 @@ export const DRUGS = [
       { label: '悦康药业公告（2026-12-08）· 新浪财经转载', url: 'https://finance.sina.com.cn/stock/bxjj/2026-12-08/doc-inkcmkmi3016698.shtml' },
     ],
   },
+  {
+    id: 'd36', name: 'CIN-111', nameEn: 'CIN-111', target: '血管紧张素原（AGT）',
+    tech: 'siRNA', stage: '早期在研', category: '降压',
+    mechanism: '长效小干扰 RNA（siRNA），沉默肝脏血管紧张素原（AGT）表达，从源头减少肾素-血管紧张素-醛固酮系统（RAAS）底物；设计目标为每年给药 1–2 次。与 zilebesiran、YKYY029 同属 AGT 靶向 siRNA 路线。',
+    indication: '高血压（在研适应症）；CinPressa 已获得 CIN-111 中国以外地区独占许可。',
+    endpoint: '在研中，尚未公布关键结果。美国 FDA 已批准其新药临床试验申请（IND），首次人体 I 期单次剂量递增、随机安慰剂对照研究已开始给药，纳入轻中度高血压成人，随访最长 48 周，观察血浆 AGT 与血压变化的持续时间；企业公告称起始（最低）剂量已见血浆 AGT 显著下降（未披露具体数值）。该药尚未获任何监管机构批准上市。',
+    source: 'CinRx / CinPressa 公告（2026-12-15，Business Wire）',
+    sourceLinks: [
+      { label: 'CinPressa 公告（2026-12-15）', url: 'https://www.cinpressa.com/news/2026-12-15-cinpressa-launch' },
+      { label: 'Business Wire 公告原文（2026-12-15）', url: 'https://www.businesswire.com/news/home/20261215426893/en/CinRx-Pharma-Launches-CinPressa-Pharma-to-Develop-CIN-111-a-Long-Acting-Angiotensinogen-siRNA-and-Announces-FDA-IND-Clearance-and-First-in-Human-Dosing' },
+    ],
+  },
 ];
 
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
+  {
+    id: 'e43', date: '2026-12-15', type: '试验推进', level: '一般',
+    title: 'CIN-111（AGT 靶向长效 siRNA）获美国 FDA 临床试验批准，首次人体 I 期研究已开始给药',
+    summary: 'CinRx Pharma 2026 年 12 月 15 日宣布成立 CinPressa Pharma 开发 CIN-111，并披露美国 FDA 已批准其新药临床试验申请（IND），首次人体 I 期研究已开始给药。CIN-111 为长效小干扰 RNA（siRNA），沉默肝脏血管紧张素原（AGT）表达，从源头减少肾素-血管紧张素-醛固酮系统（RAAS）底物，设计目标为每年给药 1–2 次；CinPressa 已获得该药中国以外地区独占许可。I 期为随机、安慰剂对照、单次剂量递增研究，纳入轻中度高血压成人，随访最长 48 周，观察血浆 AGT 与血压变化的持续时间。企业公告称起始（最低）剂量已见血浆 AGT 显著下降，提示靶点结合，但未披露具体数值、样本量与安全性数据；该药尚未获任何监管机构批准上市，降压效果与持续时间尚待后续剂量递增及更大规模研究验证。',
+    source: 'CinRx / CinPressa 公告（2026-12-15，Business Wire）',
+    sourceLinks: [
+      { label: 'CinPressa 公告（2026-12-15）', url: 'https://www.cinpressa.com/news/2026-12-15-cinpressa-launch' },
+      { label: 'Business Wire 公告原文（2026-12-15）', url: 'https://www.businesswire.com/news/home/20261215426893/en/CinRx-Pharma-Launches-CinPressa-Pharma-to-Develop-CIN-111-a-Long-Acting-Angiotensinogen-siRNA-and-Announces-FDA-IND-Clearance-and-First-in-Human-Dosing' },
+    ],
+    drug: 'CIN-111', target: '血管紧张素原（AGT）', tech: 'siRNA', stage: '早期在研',
+  },
   {
     id: 'e40', date: '2026-12-10', type: '获批', level: '重要',
     title: 'Enlicitide（Lipfendra）获 EMA 人用药品委员会（CHMP）积极意见：有望成为欧盟首款每日一次口服 PCSK9 抑制剂',
@@ -1145,6 +1168,10 @@ export const TRIALS = [
   { id: 't28', trial: 'HEART-3', drug: 'VERVE-102', phase: 'II期', indication: '已确诊或高危动脉粥样硬化性心血管疾病，需进一步降低 LDL-C', endpoint: '90 天 LDL-C 较基线变化百分比', status: '进行中（招募中）', result: '在研中，尚未公布结果；I期 Heart-2：最高剂量组 LDL-C -62%（NEJM 2026-05-25）', nct: 'NCT07839936', changeLog: '2026-09-24 II期 HEART-3 在 ClinicalTrials.gov 登记并启动招募（175 人）→ 预计 2028-08 完成主要终点评估。',
     sourceLinks: [
       { label: 'ClinicalTrials.gov NCT07839936', url: 'https://clinicaltrials.gov/study/NCT07839936' },
+    ], },
+  { id: 't29', trial: 'CIN-111 I 期（首次人体）', drug: 'CIN-111', phase: 'I期', indication: '轻中度高血压', endpoint: '血浆 AGT 与血压变化的幅度与持续时间（随访最长 48 周）', status: '进行中', result: '在研中，尚未公布关键结果；企业公告称起始（最低）剂量已见血浆 AGT 显著下降（未披露具体数值）', nct: '', changeLog: '2026-12-15 CinRx / CinPressa 宣布美国 FDA 已批准 IND，随机、安慰剂对照、单次剂量递增 I 期研究已开始给药。',
+    sourceLinks: [
+      { label: 'CinPressa 公告（2026-12-15）', url: 'https://www.cinpressa.com/news/2026-12-15-cinpressa-launch' },
     ], },
 ];
 
