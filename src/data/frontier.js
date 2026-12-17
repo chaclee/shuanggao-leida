@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-16';
+export const DATA_AS_OF = '2026-12-17';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -123,8 +123,8 @@ export const DRUGS = [
     tech: '口服小分子', stage: '已上市', category: '降脂',
     mechanism: '新型大环肽，口服后结合 PCSK9，阻止其与 LDL 受体结合，增加肝细胞表面 LDL 受体数量，加速 LDL-C 清除；每日一次口服，空腹服用、服药后 30 分钟内禁食。',
     indication: '成人高胆固醇血症（含杂合子家族性高胆固醇血症），作为饮食与运动的辅助治疗（美国 FDA 2026-07 批准）；欧盟 CHMP 2026-12-10 给出积极意见，建议批准用于原发性高胆固醇血症或混合型血脂异常成人，欧洲委员会最终决定预计在未来两个月内作出。',
-    endpoint: 'CORALreef Lipids III期：24 周 LDL-C 较基线下降 57.1%，安慰剂校正降幅 55.8 个百分点（约 56%）；CORALreef HeFH：安慰剂校正降幅约 59%；CORALreef Extension 延长研究（2,774 人，AHA 2026）：LDL-C 降幅持续至 104 周，延长研究第 8 周较原试验基线 -57.5%，因不良事件停药率 1.6%；PREVENT 风险分层分析显示无心血管病史人群各风险组 24 周安慰剂校正降幅 57%–63%。心血管结局试验 CORALreef Outcomes（14,500 余人）进行中，尚未公布关键结果。',
-    source: 'CORALreef Lipids 试验（NEJM 2026），ClinicalTrials.gov NCT05952856；AHA 2026 年会摘要（CORALreef Extension，NCT06492291）；FDA 批准公告（2026-07）；EMA CHMP 积极意见（2026-12-10）',
+    endpoint: 'CORALreef Lipids III期：24 周 LDL-C 较基线下降 57.1%，安慰剂校正降幅 55.8 个百分点（约 56%）；CORALreef HeFH：安慰剂校正降幅约 59%；CORALreef Extension 延长研究（2,774 人，AHA 2026）：LDL-C 降幅持续至 104 周，延长研究第 8 周较原试验基线 -57.5%，因不良事件停药率 1.6%；PREVENT 风险分层分析显示无心血管病史人群各风险组 24 周安慰剂校正降幅 57%–63%。CORALreef Combination III期（996 名未治疗高胆固醇血症成人，2026-12-16 顶线结果）：enlicitide 20 mg 联合瑞舒伐他汀 40 / 20 / 10 / 5 mg 第 8 周 LDL-C 降幅均优于安慰剂及任一单药，达主要终点与全部关键次要终点，无新的安全性信号；具体降幅数值尚未披露，默沙东计划评估两药固定剂量复方。心血管结局试验 CORALreef Outcomes（14,500 余人）进行中，尚未公布关键结果。',
+    source: 'CORALreef Lipids 试验（NEJM 2026），ClinicalTrials.gov NCT05952856；AHA 2026 年会摘要（CORALreef Extension，NCT06492291）；FDA 批准公告（2026-07）；EMA CHMP 积极意见（2026-12-10）；默沙东 CORALreef Combination 顶线结果公告（2026-12-16，NCT07216482）',
     image: 'https://upload.wikimedia.org/wikipedia/commons/1/18/Enlicitide_decanoate.svg',
     imageCaption: '化学结构式（Enlicitide decanoate）',
     imageCredit: 'Wikimedia Commons',
@@ -135,6 +135,8 @@ export const DRUGS = [
       { label: 'CORALreef Extension（AHA 2026 摘要）· AJMC 报道', url: 'https://www.ajmc.com/view/enlicitide-ldl-c-lowering-holds-across-risk-levels-up-to-2-years' },
       { label: 'ClinicalTrials.gov NCT06492291', url: 'https://clinicaltrials.gov/study/NCT06492291' },
       { label: 'EMA Lipfendra 药物页（CHMP 积极意见 2026-12-10）', url: 'https://www.ema.europa.eu/en/medicines/human/EPAR/lipfendra' },
+      { label: '默沙东 CORALreef Combination 公告（2026-12-16）', url: 'https://www.merck.com/news/mercks-lipfendra-enlicitide-coadministered-with-rosuvastatin-met-all-primary-and-key-secondary-endpoints-in-phase-3-coralreef-combination-study-in-adults-with-hypercholesterolemia/' },
+      { label: 'ClinicalTrials.gov NCT07216482', url: 'https://clinicaltrials.gov/study/NCT07216482' },
     ],
   },
   {
@@ -565,6 +567,17 @@ export const DRUGS = [
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
+  {
+    id: 'e44', date: '2026-12-16', type: '结果公布', level: '重要',
+    title: 'Enlicitide 联合瑞舒伐他汀 III 期 CORALreef Combination 达主要终点：各剂量组合降 LDL 均优于单药',
+    summary: '默沙东 2026 年 12 月 16 日公布口服 PCSK9 抑制剂 enlicitide（商品名 Lipfendra，20 mg 每日一次）联合瑞舒伐他汀的 III 期 CORALreef Combination 研究（NCT07216482）顶线结果：996 名入组时未接受任何降脂治疗的高胆固醇血症成人（基线 LDL-C ≥100 mg/dL，筛选前至少 6 周未用降脂药），随机分入 enlicitide 联合瑞舒伐他汀 40 / 20 / 10 / 5 mg、对应剂量瑞舒伐他汀单药及 enlicitide 单药共 9 组。研究达到主要终点（第 8 周 LDL-C 较基线平均变化百分比）及全部关键次要终点；第 8 周时各剂量组合的 LDL-C 降幅均统计学显著且具临床意义地优于安慰剂，也优于 enlicitide 或瑞舒伐他汀任一单药。两药单用与联用的安全性与已知特征一致，未发现新的安全性信号。默沙东本次未披露各组具体降幅数值，称完整结果将在后续学术会议公布并提交监管机构，并计划在 III 期项目中评估 enlicitide 与瑞舒伐他汀的固定剂量复方（单片每日一次）。该药已于 2026 年 7 月获美国 FDA 批准单药（饮食与运动辅助）；心血管结局试验 CORALreef Outcomes（14,500 余人，已完成入组）仍在进行中，尚未公布关键结果，联合用药能否减少心血管事件尚待验证。',
+    source: '默沙东公告（2026-12-16）；ClinicalTrials.gov NCT07216482',
+    sourceLinks: [
+      { label: '默沙东公告（2026-12-16）', url: 'https://www.merck.com/news/mercks-lipfendra-enlicitide-coadministered-with-rosuvastatin-met-all-primary-and-key-secondary-endpoints-in-phase-3-coralreef-combination-study-in-adults-with-hypercholesterolemia/' },
+      { label: 'ClinicalTrials.gov NCT07216482', url: 'https://clinicaltrials.gov/study/NCT07216482' },
+    ],
+    drug: 'Enlicitide', target: 'PCSK9', tech: '口服小分子', stage: '已上市',
+  },
   {
     id: 'e43', date: '2026-12-15', type: '试验推进', level: '一般',
     title: 'CIN-111（AGT 靶向长效 siRNA）获美国 FDA 临床试验批准，首次人体 I 期研究已开始给药',
@@ -1172,6 +1185,11 @@ export const TRIALS = [
   { id: 't29', trial: 'CIN-111 I 期（首次人体）', drug: 'CIN-111', phase: 'I期', indication: '轻中度高血压', endpoint: '血浆 AGT 与血压变化的幅度与持续时间（随访最长 48 周）', status: '进行中', result: '在研中，尚未公布关键结果；企业公告称起始（最低）剂量已见血浆 AGT 显著下降（未披露具体数值）', nct: '', changeLog: '2026-12-15 CinRx / CinPressa 宣布美国 FDA 已批准 IND，随机、安慰剂对照、单次剂量递增 I 期研究已开始给药。',
     sourceLinks: [
       { label: 'CinPressa 公告（2026-12-15）', url: 'https://www.cinpressa.com/news/2026-12-15-cinpressa-launch' },
+    ], },
+  { id: 't30', trial: 'CORALreef Combination', drug: 'Enlicitide + 瑞舒伐他汀', phase: 'III期', indication: '未治疗高胆固醇血症（基线 LDL-C ≥100 mg/dL）', endpoint: '第 8 周 LDL-C 较基线平均变化百分比', status: '已完成（顶线结果已公布）', result: '996 人：enlicitide 20 mg 联合瑞舒伐他汀 40 / 20 / 10 / 5 mg 各剂量组第 8 周 LDL-C 降幅均优于安慰剂及任一单药，达主要终点与全部关键次要终点，无新的安全性信号；具体降幅数值尚未披露（默沙东公告 2026-12-16）', nct: 'NCT07216482', changeLog: '2026-12-16 默沙东公布顶线结果达主要终点 → 完整结果待学术会议公布并提交监管机构；固定剂量复方评估计划中。',
+    sourceLinks: [
+      { label: '默沙东公告（2026-12-16）', url: 'https://www.merck.com/news/mercks-lipfendra-enlicitide-coadministered-with-rosuvastatin-met-all-primary-and-key-secondary-endpoints-in-phase-3-coralreef-combination-study-in-adults-with-hypercholesterolemia/' },
+      { label: 'ClinicalTrials.gov NCT07216482', url: 'https://clinicaltrials.gov/study/NCT07216482' },
     ], },
 ];
 
