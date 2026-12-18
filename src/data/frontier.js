@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-17';
+export const DATA_AS_OF = '2026-12-18';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -567,6 +567,17 @@ export const DRUGS = [
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
+  {
+    id: 'e45', date: '2026-12-17', type: '指南更新', level: '重要',
+    title: 'AHA/ASA 发布 2026 年自发性脑出血指南：急性期收缩压目标 130–140 mmHg，长期控制 <130/80 mmHg',
+    summary: '美国心脏协会/美国卒中协会（AHA/ASA）2026 年 12 月 17 日在《卒中》（Stroke）发布《2026 年自发性脑出血管理指南》，替代 2022 版，覆盖院前评估、急性期治疗至二级预防。与血压管理直接相关的更新包括：建议医院建立标准化“Code ICH”集束化流程，急诊到达后 25 分钟内完成脑影像，60 分钟内给予首剂降压药、启动抗凝逆转并完成神经外科会诊；轻中度脑出血、症状发作 6 小时内且初始收缩压 140–220 mmHg 者，建议在开始治疗后 30–60 分钟内将收缩压降至 130–140 mmHg（I 类推荐，A 级证据），初始收缩压 >220 mmHg 者应更谨慎、缓慢降压，以免损害肾功能。急性期后长期血压控制在 130/80 mmHg 以下被认为合理（IIa 类推荐）；收缩压 130–160 mmHg 者推荐三联低剂量降压药单片复方以减少卒中复发（I 类推荐，B-R 级证据，依据 TRIDENT 试验）。指南同时指出脑出血后他汀的心血管获益与再出血风险平衡尚不确定（IIb 类推荐），抗栓治疗重启需个体化评估。该指南针对的是脑出血患者，不改变一般高血压人群的降压目标。',
+    source: 'AHA/ASA 指南全文（Stroke，2026-12-17，DOI 10.1161/STR.0000000000000541）；AHA 新闻稿（2026-12-17）',
+    sourceLinks: [
+      { label: '指南全文（Stroke，2026-12-17）', url: 'https://www.ahajournals.org/doi/10.1161/STR.0000000000000541' },
+      { label: 'AHA 新闻稿（2026-12-17）', url: 'https://markets.financialcontent.com/stocks/article/newmediawire-2026-12-17-new-stroke-guideline-calls-for-faster-diagnosis-coordinated-treatment-of-bleeding-strokes' },
+    ],
+    drug: '脑出血后血压管理', target: '血压管理', tech: '指南', stage: '已发布',
+  },
   {
     id: 'e44', date: '2026-12-16', type: '结果公布', level: '重要',
     title: 'Enlicitide 联合瑞舒伐他汀 III 期 CORALreef Combination 达主要终点：各剂量组合降 LDL 均优于单药',
