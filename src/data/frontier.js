@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-18';
+export const DATA_AS_OF = '2026-12-19';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -562,11 +562,32 @@ export const DRUGS = [
       { label: 'Business Wire 公告原文（2026-12-15）', url: 'https://www.businesswire.com/news/home/20261215426893/en/CinRx-Pharma-Launches-CinPressa-Pharma-to-Develop-CIN-111-a-Long-Acting-Angiotensinogen-siRNA-and-Announces-FDA-IND-Clearance-and-First-in-Human-Dosing' },
     ],
   },
+  {
+    id: 'd37', name: 'Plozasiran', nameEn: 'Plozasiran（REDEMPLO®）', target: '载脂蛋白 C-III（APOC3）',
+    tech: 'siRNA', stage: '已上市', category: '降脂',
+    mechanism: '小干扰 RNA（siRNA），抑制肝脏载脂蛋白 C-III（APOC3）生成；APOC3 会减慢甘油三酯的分解与清除，沉默 APOC3 可显著降低甘油三酯水平。每 3 个月皮下注射一次，可自行给药。',
+    indication: '已获美国 FDA、欧盟委员会、英国 MHRA、加拿大卫生部、中国 NMPA 与澳大利亚 TGA 批准，作为饮食辅助降低家族性乳糜微粒血症综合征（FCS）成人的甘油三酯；重度高甘油三酯血症（sHTG）扩展适应症补充申请已获美国 FDA 受理并给予优先审评（2026-12-18，PDUFA 目标日期 2027-05-02），尚未批准。赛诺菲持有大中华区开发与商业化权利。',
+    endpoint: 'III 期 SHASTA-3 / SHASTA-4（共 757 名 sHTG 成人，25 mg 于基线及第 3、6、9 个月给药）：第 12 个月甘油三酯较基线中位降幅分别为 79% 与 81%；甘油三酯降至 500 mg/dL 以下者占 91% 与 93%（安慰剂 51% 与 50%），降至 150 mg/dL 以下者占 52% 与 55%（安慰剂 8% 与 2%）；合并分析急性胰腺炎事件率较安慰剂降低 78%（率比 0.22，95% CI 0.07–0.67，p=0.008）。合并安全性人群不良事件两组均为 73%，严重不良事件 8% 对 10%。',
+    source: 'Arrowhead 公告（2026-12-18，Business Wire）；SHASTA-3 / SHASTA-4 结果发表于 NEJM',
+    sourceLinks: [
+      { label: 'Arrowhead 公告原文（2026-12-18，Business Wire）', url: 'https://www.businesswire.com/news/home/20261218734737/en/Arrowhead-Pharmaceuticals-Announces-U.S.-FDA-Acceptance-of-Plozasiran-Supplemental-New-Drug-Application-with-Priority-Review-and-PDUFA-Goal-Date-of-May-2-2027' },
+    ],
+  },
 ];
 
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
+  {
+    id: 'e46', date: '2026-12-18', type: '试验推进', level: '重要',
+    title: 'Plozasiran（REDEMPLO）重度高甘油三酯血症补充申请获美国 FDA 受理并优先审评，PDUFA 目标日期 2027-05-02',
+    summary: 'Arrowhead Pharmaceuticals 2026 年 12 月 18 日宣布，美国 FDA 已受理 plozasiran（商品名 REDEMPLO）用于治疗重度高甘油三酯血症（sHTG，甘油三酯 >500 mg/dL）的补充新药申请（sNDA），并给予优先审评，PDUFA 目标行动日期为 2027 年 5 月 2 日。该申请此前已被纳入 FDA 的 STAR（分段实时审评）试点项目，符合条件的申请审评周期为 6 个月（标准为 10 个月），FDA 有可能在目标日期前至少 1 个月作出决定。申请依据为两项随机、双盲、安慰剂对照 III 期研究 SHASTA-3 与 SHASTA-4（结果已发表于《新英格兰医学杂志》），共纳入 757 名 sHTG 成人，plozasiran 25 mg 或安慰剂于基线及第 3、6、9 个月给药；第 12 个月甘油三酯较基线中位降幅分别为 79% 与 81%，甘油三酯降至 500 mg/dL 以下者占 91% 与 93%（安慰剂 51% 与 50%），降至 150 mg/dL 以下者占 52% 与 55%（安慰剂 8% 与 2%，均为 p<0.001）；合并分析显示经裁定的急性胰腺炎事件率较安慰剂降低 78%（率比 0.22，95% CI 0.07–0.67，p=0.008）。合并安全性人群中治疗期不良事件两组均为 73%，严重不良事件 plozasiran 组 8%、安慰剂组 10%，因不良事件停药两组均为 1%；血糖控制恶化 14% 对 9%，腹泻 6% 对 3%。Plozasiran 为靶向载脂蛋白 C-III（APOC3）的 siRNA，每 3 个月皮下注射一次；目前已获美国 FDA、欧盟委员会、英国 MHRA、加拿大卫生部、中国 NMPA 与澳大利亚 TGA 批准作为饮食辅助降低家族性乳糜微粒血症综合征（FCS）成人的甘油三酯，本次为向更广泛 sHTG 人群的适应症扩展，受理与优先审评不等于批准，审评结果待 2027 年 5 月前后揭晓。',
+    source: 'Arrowhead 公告（2026-12-18，Business Wire）；SHASTA-3 / SHASTA-4 结果发表于 NEJM',
+    sourceLinks: [
+      { label: 'Arrowhead 公告原文（2026-12-18，Business Wire）', url: 'https://www.businesswire.com/news/home/20261218734737/en/Arrowhead-Pharmaceuticals-Announces-U.S.-FDA-Acceptance-of-Plozasiran-Supplemental-New-Drug-Application-with-Priority-Review-and-PDUFA-Goal-Date-of-May-2-2027' },
+    ],
+    drug: 'Plozasiran', target: '载脂蛋白 C-III（APOC3）', tech: 'siRNA', stage: '已上市',
+  },
   {
     id: 'e45', date: '2026-12-17', type: '指南更新', level: '重要',
     title: 'AHA/ASA 发布 2026 年自发性脑出血指南：急性期收缩压目标 130–140 mmHg，长期控制 <130/80 mmHg',
@@ -1201,6 +1222,10 @@ export const TRIALS = [
     sourceLinks: [
       { label: '默沙东公告（2026-12-16）', url: 'https://www.merck.com/news/mercks-lipfendra-enlicitide-coadministered-with-rosuvastatin-met-all-primary-and-key-secondary-endpoints-in-phase-3-coralreef-combination-study-in-adults-with-hypercholesterolemia/' },
       { label: 'ClinicalTrials.gov NCT07216482', url: 'https://clinicaltrials.gov/study/NCT07216482' },
+    ], },
+  { id: 't31', trial: 'SHASTA-3 / SHASTA-4', drug: 'Plozasiran', phase: 'III期', indication: '重度高甘油三酯血症（甘油三酯 >500 mg/dL）', endpoint: '第 12 个月甘油三酯较基线中位变化', status: '已完成（结果已公布，补充申请审评中）', result: '757 人：plozasiran 25 mg（基线及第 3、6、9 个月给药）第 12 个月甘油三酯中位降幅 SHASTA-3 为 79%、SHASTA-4 为 81%；降至 500 mg/dL 以下者 91% 与 93%（安慰剂 51% 与 50%）；合并分析急性胰腺炎事件率较安慰剂降低 78%（率比 0.22，p=0.008）（NEJM）', nct: '', changeLog: 'SHASTA-3 / SHASTA-4 结果发表于 NEJM → 2026-12-18 美国 FDA 受理重度高甘油三酯血症补充申请并给予优先审评（STAR 试点，PDUFA 目标日期 2027-05-02）。',
+    sourceLinks: [
+      { label: 'Arrowhead 公告原文（2026-12-18，Business Wire）', url: 'https://www.businesswire.com/news/home/20261218734737/en/Arrowhead-Pharmaceuticals-Announces-U.S.-FDA-Acceptance-of-Plozasiran-Supplemental-New-Drug-Application-with-Priority-Review-and-PDUFA-Goal-Date-of-May-2-2027' },
     ], },
 ];
 
