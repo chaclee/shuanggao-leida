@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-19';
+export const DATA_AS_OF = '2026-12-20';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -573,6 +573,20 @@ export const DRUGS = [
       { label: 'Arrowhead 公告原文（2026-12-18，Business Wire）', url: 'https://www.businesswire.com/news/home/20261218734737/en/Arrowhead-Pharmaceuticals-Announces-U.S.-FDA-Acceptance-of-Plozasiran-Supplemental-New-Drug-Application-with-Priority-Review-and-PDUFA-Goal-Date-of-May-2-2027' },
     ],
   },
+  {
+    id: 'd38', name: 'Laroprovstat', nameEn: 'Laroprovstat（AZD0780）', target: 'PCSK9',
+    tech: '口服小分子', stage: 'III期进行中', category: '降脂',
+    mechanism: '口服小分子 PCSK9 抑制剂，每日一次、无进食限制；与 enlicitide 竞争性阻断 PCSK9 与 LDL 受体结合不同，laroprovstat 抑制 PCSK9 介导的 LDL 受体溶酶体转运降解，使更多 LDL 受体回到肝细胞表面清除 LDL-C。',
+    indication: '高胆固醇血症（在研适应症，阿斯利康开发）；单药与 laroprovstat/瑞舒伐他汀固定剂量复方均在 III 期开发中，尚未获任何监管机构批准上市。',
+    endpoint: 'II 期 PURSUIT 试验（428 名已用中高强度他汀的高胆固醇血症患者，NCT06173570）：12 周时 1 / 3 / 10 / 30 mg 组 LDL-C 安慰剂校正降幅分别为 35.3% / 37.9% / 45.2% / 50.7%；30 mg 组 84% 达到 LDL-C <70 mg/dL 目标（安慰剂 13%）；不良事件 38.2% 对 32.6%，因不良事件停药 1.5% 对 2.3%。III 期项目包括 AZURE-LDL / AZURE-HeFH（单药）与 reAZURE-PLUS / reAZURE-NAIVE（与瑞舒伐他汀复方），阿斯利康预计首批 III 期数据 2027 年上半年公布；心血管结局试验 reAZURE-AMI（急性心梗住院患者，计划入组 10,000 人，NCT07956039）已于 2026-11-24 在 ClinicalTrials.gov 首次登记，主要终点为首次 MACE-PLUS 事件时间，尚未公布关键结果。',
+    source: 'PURSUIT 试验（JACC 2025，NCT06173570）；阿斯利康 2026 年三季度业绩材料（2026-10-30）；ClinicalTrials.gov NCT07956039 / NCT07619118',
+    sourceLinks: [
+      { label: 'PURSUIT 试验（JACC 2025）', url: 'https://www.sciencedirect.com/science/article/pii/S0735109725059078' },
+      { label: 'ClinicalTrials.gov NCT06173570（PURSUIT）', url: 'https://clinicaltrials.gov/study/NCT06173570' },
+      { label: 'ClinicalTrials.gov NCT07956039（reAZURE-AMI）', url: 'https://clinicaltrials.gov/study/NCT07956039' },
+      { label: 'ClinicalTrials.gov NCT07619118（laroprovstat/瑞舒伐他汀复方 III 期）', url: 'https://clinicaltrials.gov/study/NCT07619118' },
+    ],
+  },
 ];
 
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
@@ -704,6 +718,17 @@ export const RADAR_EVENTS = [
       { label: '欧盟委员会批准公告（2026-09-21）· GlobeNewswire', url: 'https://www.prnewswire.com/news-releases/menarini-group-and-newamsterdam-pharma-receive-european-commission-approval-for-ubeslo-obicetrapib-monotherapy-and-evlarco-obicetrapib-plus-ezetimibe-fixed-dose-combination-302884871.html' },
     ],
     drug: 'Obicetrapib', target: 'CETP', tech: '小分子', stage: '已上市',
+  },
+  {
+    id: 'e47', date: '2026-11-24', type: '试验推进', level: '重要',
+    title: 'Laroprovstat/瑞舒伐他汀复方心血管结局试验 reAZURE-AMI 登记：计划入组 10,000 名急性心梗患者',
+    summary: '阿斯利康口服小分子 PCSK9 抑制剂 laroprovstat（原名 AZD0780）与瑞舒伐他汀固定剂量复方的 III 期心血管结局试验 reAZURE-AMI 于 2026 年 11 月 24 日在 ClinicalTrials.gov 首次登记（NCT07956039）：计划入组 10,000 名急性心肌梗死住院患者，随机接受每日一次口服复方或常规降脂治疗，主要终点为首次 MACE-PLUS 事件（心血管死亡、心梗、缺血性卒中、急性下肢缺血、血管性大截肢或紧急动脉血运重建）的时间，随访最长约 46 个月；登记时状态为尚未招募，预计主要完成时间为 2030 年 11 月。Laroprovstat 与 enlicitide 机制不同：enlicitide 为大环肽，竞争性阻断 PCSK9 与 LDL 受体结合；laroprovstat 为小分子，抑制 PCSK9 介导的 LDL 受体溶酶体转运降解，且无进食限制。II 期 PURSUIT 试验（428 人，NCT06173570）中，30 mg 每日一次在中高强度他汀基础上 12 周 LDL-C 安慰剂校正降幅 50.7%，84% 达到 LDL-C <70 mg/dL（安慰剂 13%）。单药 AZURE-LDL / AZURE-HeFH 与复方 reAZURE-PLUS / reAZURE-NAIVE 等 III 期试验亦在进行中，阿斯利康预计首批 III 期数据 2027 年上半年公布；该药尚未获批，能否减少心血管事件尚待 reAZURE-AMI 验证。',
+    source: 'ClinicalTrials.gov NCT07956039（2026-11-24 首次登记）；PURSUIT 试验（JACC 2025）；阿斯利康 2026 年三季度业绩材料（2026-10-30）',
+    sourceLinks: [
+      { label: 'ClinicalTrials.gov NCT07956039（reAZURE-AMI）', url: 'https://clinicaltrials.gov/study/NCT07956039' },
+      { label: 'PURSUIT 试验（JACC 2025）', url: 'https://www.sciencedirect.com/science/article/pii/S0735109725059078' },
+    ],
+    drug: 'Laroprovstat', target: 'PCSK9', tech: '口服小分子', stage: 'III期进行中',
   },
   {
     id: 'e20', date: '2026-11-23', type: '结果公布', level: '重大',
@@ -1227,6 +1252,11 @@ export const TRIALS = [
     sourceLinks: [
       { label: 'Arrowhead 公告原文（2026-12-18，Business Wire）', url: 'https://www.businesswire.com/news/home/20261218734737/en/Arrowhead-Pharmaceuticals-Announces-U.S.-FDA-Acceptance-of-Plozasiran-Supplemental-New-Drug-Application-with-Priority-Review-and-PDUFA-Goal-Date-of-May-2-2027' },
     ], },
+  { id: 't32', trial: 'reAZURE-AMI', drug: 'Laroprovstat + 瑞舒伐他汀（固定剂量复方）', phase: 'III期', indication: '急性心肌梗死住院患者', endpoint: '首次 MACE-PLUS 事件时间（随访最长约 46 个月）', status: '尚未招募（登记状态，2026-11-24）', result: '在研中，尚未公布关键结果；计划入组 10,000 人，对照为常规降脂治疗，预计主要完成 2030-11', nct: 'NCT07956039', changeLog: '2025-03 II 期 PURSUIT 结果在 ACC 年会公布并发表于 JACC（30 mg 组 LDL-C 安慰剂校正降幅 50.7%）→ III 期 AZURE / reAZURE 项目推进 → 2026-11-24 reAZURE-AMI 结局试验首次登记。',
+    sourceLinks: [
+      { label: 'ClinicalTrials.gov NCT07956039', url: 'https://clinicaltrials.gov/study/NCT07956039' },
+      { label: 'PURSUIT 试验（JACC 2025）', url: 'https://www.sciencedirect.com/science/article/pii/S0735109725059078' },
+    ], },
 ];
 
 // ---------------- 医学证据分析 ----------------
@@ -1300,6 +1330,11 @@ export const EVIDENCE_LDL = [
   { drug: 'ARO-DIMER-PA（双靶点 siRNA）', result: 'LDL-C 降幅 26%–65%，甘油三酯降幅 56%–78%（I期单剂量）', note: '首个同时沉默 PCSK9 与 APOC3 的 siRNA；多剂量部分进行中，尚无心血管结局数据', source: 'AHA 2026',
     sourceLinks: [
       { label: 'Cleveland Clinic ConsultQD（AHA 2026）', url: 'https://consultqd.clevelandclinic.org/one-sirna-can-lower-both-ldl-c-and-triglycerides' },
+    ], },
+  { drug: 'Laroprovstat（口服小分子 PCSK9 抑制剂）', result: 'LDL-C 安慰剂校正降幅最高 50.7%（II 期，30 mg，12 周，他汀基础上）', note: '每日一次、无进食限制；III 期 AZURE / reAZURE 项目进行中，结局试验 reAZURE-AMI 计划入组 10,000 人，尚无心血管结局数据', source: 'PURSUIT（JACC 2025）',
+    sourceLinks: [
+      { label: 'PURSUIT 试验（JACC 2025）', url: 'https://www.sciencedirect.com/science/article/pii/S0735109725059078' },
+      { label: 'ClinicalTrials.gov NCT07956039', url: 'https://clinicaltrials.gov/study/NCT07956039' },
     ], },
 ];
 
