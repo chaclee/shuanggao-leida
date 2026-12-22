@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-20';
+export const DATA_AS_OF = '2026-12-22';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -404,12 +404,12 @@ export const DRUGS = [
     ],
   },
   {
-    id: 'd22', name: 'Lorundrostat', nameEn: 'Lorundrostat', target: '醛固酮合成酶 CYP11B2',
-    tech: '小分子', stage: 'III期完成', category: '难治性高血压',
+    id: 'd22', name: 'Lorundrostat', nameEn: 'Lorundrostat（Lohypto）', target: '醛固酮合成酶 CYP11B2',
+    tech: '小分子', stage: '已上市', category: '难治性高血压',
     mechanism: '醛固酮合成酶抑制剂，与 baxdrostat 同类机制，针对醛固酮驱动的高血压。',
-    indication: '未控制或难治性高血压（在研适应症）；美国 FDA 正在审评其新药申请，PDUFA 目标日期为 2026 年 12 月 22 日。',
-    endpoint: 'Launch-HTN III期（1,083 例未控制/难治性高血压）：50 mg 组 6 周自动诊室收缩压下降 16.9 mmHg，安慰剂校正 -9.1 mmHg（P<0.001）；12 周时安慰剂校正 -11.7 mmHg，结果发表于 JAMA 2025。Transform-HTN 开放标签延长试验（AHA 2026）：48 周时收缩压较 Launch-HTN 基线下降 17.8 mmHg，56% 的患者收缩压 <130 mmHg。',
-    source: 'Launch-HTN 试验（JAMA 2025，PMID 40587141）；Transform-HTN（AHA 2026）；Mineralys 公告',
+    indication: '与其他降压药联用，治疗其他药物控制不佳的成人高血压；美国 FDA 于 2026 年 12 月 21 日批准（商品名 Lohypto，25 mg / 50 mg 片剂），为继 baxdrostat 后第二款获批的醛固酮合成酶抑制剂，推荐剂量 50 mg 每日一次，预计 2027 年 1 月初在美国上市。',
+    endpoint: 'Launch-HTN III期（1,083 例未控制/难治性高血压）：50 mg 组 6 周自动诊室收缩压下降 16.9 mmHg，安慰剂校正 -9.1 mmHg（P<0.001）；12 周时安慰剂校正 -11.7 mmHg，结果发表于 JAMA 2025。Transform-HTN 开放标签延长试验（AHA 2026）：48 周时收缩压较 Launch-HTN 基线下降 17.8 mmHg，56% 的患者收缩压 <130 mmHg。FDA 批准基于 Launch-HTN、Advance-HTN 与 Explore-CKD；说明书警示高钾血症与低钠血症，用药前及治疗期间需监测血钾、血钠；eGFR 低至 30 ml/min/1.73 m² 的患者亦可使用（30–<60 者起始 25 mg 每日一次）。',
+    source: 'Launch-HTN 试验（JAMA 2025，PMID 40587141）；Transform-HTN（AHA 2026）；Mineralys 公告（2026-12-21，GlobeNewswire）',
     image: 'https://upload.wikimedia.org/wikipedia/commons/1/19/Lorundrostat.svg',
     imageCaption: '化学结构式',
     imageCredit: 'Wikimedia Commons',
@@ -417,6 +417,7 @@ export const DRUGS = [
       { label: 'Launch-HTN（JAMA 2025）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/40587141/' },
       { label: 'Transform-HTN 公告（2026-11-08）· GlobeNewswire', url: 'https://www.morningstar.com/news/globe-newswire/9872602/mineralys-therapeutics-presents-new-late-breaking-data-from-transform-htn-open-label-extension-trial-of-lorundrostat-in-hypertension-at-aha-scientific-sessions-2026' },
       { label: 'ClinicalTrials.gov NCT06153693', url: 'https://clinicaltrials.gov/study/NCT06153693' },
+      { label: 'FDA 批准公告（2026-12-21）· GlobeNewswire', url: 'https://www.morningstar.com/news/globe-newswire/9899633/fda-approves-mineralys-therapeutics-lohypto-lorundrostat-for-adults-with-hypertension-not-adequately-controlled-on-other-antihypertensive-medications' },
     ],
   },
   {
@@ -587,11 +588,47 @@ export const DRUGS = [
       { label: 'ClinicalTrials.gov NCT07619118（laroprovstat/瑞舒伐他汀复方 III 期）', url: 'https://clinicaltrials.gov/study/NCT07619118' },
     ],
   },
+  {
+    id: 'd39', name: '托莱西单抗', nameEn: 'Tafolecimab（信必乐® / SINTBILO®，IBI306）', target: 'PCSK9',
+    tech: '单克隆抗体', stage: '已上市', category: '降脂',
+    mechanism: '信达生物自主研发的全人源 IgG2 单克隆抗体，特异性结合 PCSK9，减少 PCSK9 介导的低密度脂蛋白受体（LDLR）内吞，增加 LDL-C 清除。',
+    indication: '已在中国获批用于成人原发性高胆固醇血症（包括杂合子家族性与非家族性）及混合型血脂异常，并纳入国家医保目录，为国产首个获批上市的 PCSK9 抗体药物；一线单药治疗非家族性高胆固醇血症或混合型血脂异常的新增适应症申请已于 2026 年 12 月 22 日获 NMPA 药审中心（CDE）受理，受理不等于批准。',
+    endpoint: 'CREDIT-5 III期（一线单药，198 名中国非家族性高胆固醇血症与混合型血脂异常患者）：12 周时 LDL-C 较基线下降 65.19%（150 mg 每两周）与 64.01%（450 mg 每四周），安慰剂组分别为 -6.61% 与 -4.31%（p<0.0001），非 HDL-C、ApoB 与 Lp(a) 亦显著下降。',
+    source: '信达生物公告（2026-11-08，CREDIT-5 结果；2026-12-22，新适应症申请获受理）；ClinicalTrials.gov NCT07473960',
+    sourceLinks: [
+      { label: '信达生物公告（2026-12-22）· PRNewswire', url: 'https://en.prnasia.com/story/561432-0.shtml' },
+      { label: 'CREDIT-5 结果公告（2026-11-08）· PRNewswire', url: 'https://www.prnewswire.com/news-releases/innovent-announces-phase-3-credit-5-study-met-primary-endpoint-sintbilo-tafolecimab-injection-as-first-line-monotherapy-treatment-for-hyperlipidemia-demonstrated-potent-lipid-lowering-efficacy-302932681.html' },
+      { label: 'ClinicalTrials.gov NCT07473960', url: 'https://clinicaltrials.gov/study/NCT07473960' },
+    ],
+  },
 ];
 
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
+  {
+    id: 'e48', date: '2026-12-22', type: '试验推进', level: '重要',
+    title: '信必乐（托莱西单抗）一线单药治疗高脂血症新增适应症申请获 NMPA 受理',
+    summary: '信达生物 2026 年 12 月 22 日宣布，其自主研发的 PCSK9 单抗信必乐®（托莱西单抗注射液，研发编号 IBI306）新增适应症上市许可申请已获中国国家药品监督管理局（NMPA）药品审评中心（CDE）受理，拟单药用于治疗非家族性高胆固醇血症或混合型血脂异常。申请基于 III期 CREDIT-5 研究（NCT07473960）：198 名中国患者中，12 周时 LDL-C 较基线下降 65.19%（150 mg 每两周）与 64.01%（450 mg 每四周），安慰剂组分别为 -6.61% 与 -4.31%（p<0.0001），全部关键次要终点亦达标，非 HDL-C、ApoB 与 Lp(a) 显著下降，未见新的安全性信号。托莱西单抗为国产首个获批上市的 PCSK9 抗体药物，已纳入国家医保目录，现行获批适应症为成人原发性高胆固醇血症及混合型血脂异常；本次为向一线单药（不依赖他汀）用法的扩展，受理不等于批准，审评结果待揭晓。',
+    source: '信达生物公告（2026-12-22，PRNewswire）；ClinicalTrials.gov NCT07473960',
+    sourceLinks: [
+      { label: '信达生物公告原文（2026-12-22）· PRNewswire', url: 'https://en.prnasia.com/story/561432-0.shtml' },
+      { label: 'ClinicalTrials.gov NCT07473960', url: 'https://clinicaltrials.gov/study/NCT07473960' },
+    ],
+    drug: 'Tafolecimab', target: 'PCSK9', tech: '单克隆抗体', stage: '已上市',
+  },
+  {
+    id: 'e49', date: '2026-12-21', type: '获批', level: '重要',
+    title: 'Lorundrostat（Lohypto）获美国 FDA 批准：第二款醛固酮合成酶抑制剂',
+    summary: 'Mineralys Therapeutics 2026 年 12 月 21 日宣布，美国 FDA 已批准 lorundrostat（商品名 Lohypto）25 mg 与 50 mg 片剂，与其他降压药联用，治疗其他药物控制不佳的成人高血压；这是继 2026 年 5 月 baxdrostat（Baxfendy）之后第二款获批的醛固酮合成酶抑制剂，预计 2027 年 1 月初在美国上市。批准基于 Launch-HTN、Advance-HTN 与 Explore-CKD 三项试验：Launch-HTN 中 50 mg 组收缩压较基线下降 16.8 mmHg（第 6 周主要终点）与 19.0 mmHg（第 12 周），安慰剂校正降幅分别为 8.9 与 11.6 mmHg，降压最早于第 2 周出现并在 Transform-HTN 延长试验中维持至第 48 周。推荐剂量为 50 mg 每日一次；高钾血症或低钠血症风险较高者以 25 mg 起始，eGFR 30–<60 ml/min/1.73 m² 者用 25 mg 每日一次，公司称其为同类中唯一可用至 eGFR 30 的获批药物。说明书警示高钾血症与低钠血症，用药前及治疗期间需监测血钾、血钠；最常见不良反应（>5% 且高于安慰剂）为肾功能受损、低钠血症、高钾血症与低血压。',
+    source: 'Mineralys 公告（2026-12-21，GlobeNewswire）；Launch-HTN 试验（JAMA 2025）',
+    sourceLinks: [
+      { label: 'Mineralys 公告原文（2026-12-21）· GlobeNewswire', url: 'https://www.morningstar.com/news/globe-newswire/9899633/fda-approves-mineralys-therapeutics-lohypto-lorundrostat-for-adults-with-hypertension-not-adequately-controlled-on-other-antihypertensive-medications' },
+      { label: 'Launch-HTN（JAMA 2025）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/40587141/' },
+      { label: 'ClinicalTrials.gov NCT06153693', url: 'https://clinicaltrials.gov/study/NCT06153693' },
+    ],
+    drug: 'Lorundrostat', target: 'CYP11B2', tech: '小分子', stage: '已上市',
+  },
   {
     id: 'e46', date: '2026-12-18', type: '试验推进', level: '重要',
     title: 'Plozasiran（REDEMPLO）重度高甘油三酯血症补充申请获美国 FDA 受理并优先审评，PDUFA 目标日期 2027-05-02',
@@ -1127,7 +1164,7 @@ export const TRIALS = [
       { label: 'FigHTN（JASN 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/40913594/' },
       { label: 'ClinicalTrials.gov NCT05432167', url: 'https://clinicaltrials.gov/study/NCT05432167' },
     ], },
-  { id: 't18', trial: 'Launch-HTN', drug: 'Lorundrostat', phase: 'III期', indication: '未控制 / 难治性高血压', endpoint: '6 周自动诊室收缩压较基线变化', status: '已完成（结果已公布）', result: '50 mg 组 6 周安慰剂校正 -9.1 mmHg，12 周 -11.7 mmHg（JAMA 2025）；延长试验 Transform-HTN 48 周降幅维持 17.8 mmHg', nct: 'NCT06153693', changeLog: '2025-03 III期 topline 达主要终点 → 2025-06 发表于 JAMA → 2026-11-08 Transform-HTN 48 周数据在 AHA 2026 公布 → FDA 审评中，PDUFA 目标日期 2026-12-22。',
+  { id: 't18', trial: 'Launch-HTN', drug: 'Lorundrostat', phase: 'III期', indication: '未控制 / 难治性高血压', endpoint: '6 周自动诊室收缩压较基线变化', status: '已完成（结果已公布）', result: '50 mg 组 6 周安慰剂校正 -9.1 mmHg，12 周 -11.7 mmHg（JAMA 2025）；延长试验 Transform-HTN 48 周降幅维持 17.8 mmHg', nct: 'NCT06153693', changeLog: '2025-03 III期 topline 达主要终点 → 2025-06 发表于 JAMA → 2026-11-08 Transform-HTN 48 周数据在 AHA 2026 公布 → 2026-12-21 获美国 FDA 批准（商品名 Lohypto，联用治疗控制不佳的成人高血压），预计 2027 年 1 月初上市。',
     sourceLinks: [
       { label: 'Launch-HTN（JAMA 2025）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/40587141/' },
       { label: 'ClinicalTrials.gov NCT06153693', url: 'https://clinicaltrials.gov/study/NCT06153693' },
@@ -1257,6 +1294,7 @@ export const TRIALS = [
       { label: 'ClinicalTrials.gov NCT07956039', url: 'https://clinicaltrials.gov/study/NCT07956039' },
       { label: 'PURSUIT 试验（JACC 2025）', url: 'https://www.sciencedirect.com/science/article/pii/S0735109725059078' },
     ], },
+  { id: 't33', trial: 'CREDIT-5', drug: '托莱西单抗（信必乐®）', phase: 'III期', indication: '非家族性高胆固醇血症 / 混合型血脂异常（一线单药）', endpoint: '12 周 LDL-C 较基线变化百分比', status: '已完成（新适应症申请已获 NMPA 受理）', result: '198 人：12 周 LDL-C 较基线下降 65.19%（150 mg 每两周）与 64.01%（450 mg 每四周），安慰剂组 -6.61% 与 -4.31%（p<0.0001）；非 HDL-C、ApoB、Lp(a) 显著下降', nct: 'NCT07473960', changeLog: '2026-11-08 III期达主要终点（信达生物公告）→ 2026-12-22 一线单药新增适应症申请获 NMPA 药审中心受理，受理不等于批准。' },
 ];
 
 // ---------------- 医学证据分析 ----------------
@@ -1264,6 +1302,11 @@ export const EVIDENCE_SBP = [
   { drug: 'Baxdrostat 2 mg（BaxHTN）', population: '未控制 / 难治性高血压', result: '安慰剂校正 -9.8 mmHg（12 周诊室 SBP）', type: '替代终点', source: 'NEJM 2025',
     sourceLinks: [
       { label: 'BaxHTN（NEJM 2025）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/40888730/' },
+    ], },
+  { drug: 'Lorundrostat 50 mg（Launch-HTN）', population: '未控制 / 难治性高血压', result: '安慰剂校正 -8.9 mmHg（6 周自动诊室 SBP，主要终点）；12 周 -11.6 mmHg', type: '替代终点', source: 'JAMA 2025；FDA 批准公告（2026-12-21）',
+    sourceLinks: [
+      { label: 'Launch-HTN（JAMA 2025）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/40587141/' },
+      { label: 'FDA 批准公告（2026-12-21）· GlobeNewswire', url: 'https://www.morningstar.com/news/globe-newswire/9899633/fda-approves-mineralys-therapeutics-lohypto-lorundrostat-for-adults-with-hypertension-not-adequately-controlled-on-other-antihypertensive-medications' },
     ], },
   { drug: 'Zilebesiran 300 mg（KARDIA-1）', population: '轻中度高血压', result: '安慰剂校正 -16.7 mmHg（3 个月 24 h 动态 SBP）', type: '替代终点', source: 'JAMA 2024',
     sourceLinks: [
