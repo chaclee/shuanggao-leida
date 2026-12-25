@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-22';
+export const DATA_AS_OF = '2026-12-25';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -977,6 +977,18 @@ export const RADAR_EVENTS = [
       { label: '2026 ACC/AHA 血脂指南 · PubMed检索', url: 'https://pubmed.ncbi.nlm.nih.gov/?term=2026+ACC%2FAHA+cholesterol+guideline' },
     ],
     drug: '—', target: 'Lp(a)', tech: '—', stage: '—',
+  },
+  {
+    id: 'e50', date: '2026-08-28', type: '指南更新', level: '重要',
+    title: 'ESC 发布首部心血管病合并慢性肾病指南：CKD 患者收缩压目标 120–129 mmHg，eGFR <60 者不论血脂水平均推荐强化他汀方案',
+    summary: '欧洲心脏病学会（ESC）与欧洲肾脏协会（ERA）2026 年 8 月 28 日在《欧洲心脏杂志》在线发布首部专门针对心血管病合并慢性肾病（CKD）的指南，8 月 29 日在 ESC 2026 年会宣讲；指南提出“STAMP on CKD”框架（筛查、分诊、处理 CKD 风险、调整心血管病管理、规划医疗服务）。与血压、血脂直接相关的推荐包括：所有心血管病患者（含高血压）均应以估算肾小球滤过率（eGFR）加尿白蛋白筛查 CKD（I 类推荐，C 级证据）；CKD 患者以标准化诊室血压筛查高血压，eGFR ≥30 ml/min/1.73 m² 且标准化诊室血压 ≥130/80 mmHg 者应强化降压，收缩压目标为 120–129 mmHg（可耐受时，I 类推荐，A 级证据），eGFR <30 者目标个体化，并推荐以动态或家庭血压监测识别白大衣、隐匿性与夜间高血压。血脂方面：新诊断 CKD 应查基线血脂谱（总胆固醇、LDL-C、HDL-C、甘油三酯，I 类推荐，C 级证据），可考虑测非 HDL-C 或载脂蛋白 B；未接受肾脏替代治疗且 eGFR <60 ml/min/1.73 m² 者，不论基线血脂水平，均推荐在 CKD 中已证实安全的强化他汀类方案（如中、高强度他汀单用或联合依折麦布，I 类推荐，A 级证据）以降低主要动脉粥样硬化事件风险；Lp(a) 可考虑纳入基线血脂评估，但降低 Lp(a) 的干预试验仍在进行中。指南同时强调尽早使用肾素-血管紧张素系统抑制剂与 SGLT2 抑制剂并联合他汀类治疗。上述血压与他汀推荐针对 CKD 人群，不改变一般高血压或高血脂人群的治疗目标。本条为 2026-12-25 回填的站内缺口，非当日新消息。',
+    source: 'ESC/ERA 指南全文（Eur Heart J，2026-08-28 在线发表，DOI 10.1093/eurheartj/ehag098，PMID 42661426）；ESC 新闻稿（2026-08-28）',
+    sourceLinks: [
+      { label: '指南全文（Eur Heart J，DOI 10.1093/eurheartj/ehag098）', url: 'https://doi.org/10.1093/eurheartj/ehag098' },
+      { label: 'ESC 新闻稿（2026-08-28）', url: 'https://www.escardio.org/news/press/press-releases/new-esc-guidelines-recommend-all-patients-with-heart-disease-are-tested-for-kidney-disease/' },
+      { label: 'PubMed PMID 42661426', url: 'https://pubmed.ncbi.nlm.nih.gov/42661426/' },
+    ],
+    drug: '心血管病合并慢性肾病管理', target: '血压 / 血脂管理', tech: '指南', stage: '已发布',
   },
   {
     id: 'e14', date: '2026-07-16', type: '获批', level: '重大',
