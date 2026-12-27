@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-26';
+export const DATA_AS_OF = '2026-12-27';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -613,11 +613,32 @@ export const DRUGS = [
       { label: '步长制药公告报道（2026-12-24）· 新浪财经', url: 'https://finance.sina.com.cn/stock/zqgd/2026-12-24/doc-inkffwuf7511671.shtml' },
     ],
   },
+  {
+    id: 'd41', name: 'BEBT-706注射液', nameEn: 'BEBT-706 Injection', target: 'PCSK9 / LPA（载脂蛋白(a)）',
+    tech: 'siRNA', stage: '早期在研', category: 'Lp(a)',
+    mechanism: '广州必贝特自主研发的 PCSK9/Lp(a) 双靶点小干扰 RNA（siRNA），基于 GDOC（GalNAc 双寡核苷酸偶联物）递送平台，同时靶向编码 PCSK9 的 mRNA 与编码载脂蛋白(a)［apo(a)］的 LPA mRNA；皮下注射后经去唾液酸糖蛋白受体（ASGPR）介导的内吞递送至肝细胞，同时沉默 LPA 与 PCSK9 基因表达，一方面减少 Lp(a) 生成，另一方面减少低密度脂蛋白受体（LDLR）降解、增强肝脏对 LDL 的清除。',
+    indication: '拟用于治疗伴有脂蛋白(a)水平升高且低密度脂蛋白胆固醇水平高于其个体治疗目标的成年患者（在研适应症）；临床试验申请已于 2026 年 12 月获中国 NMPA 受理（受理号 CXHL2601648），受理不等于临床试验批准，尚需获得 NMPA 临床试验批准后才能开展研究。',
+    endpoint: '在研中，尚未公布关键结果。非临床研究显示，人源化基因工程小鼠模型中单次给予 10 mg/kg BEBT-706 后，血清 Lp(a) 与 PCSK9 水平的最大降幅均不低于 93%；另一项小鼠试验中，与两种单靶点 siRNA 联合给药对照组相比，BEBT-706 组表现出更强且更持久的双靶点抑制作用。公告未披露人体剂量、给药间隔、试验分期与任何临床数据，动物结果不能推断人体疗效与安全性。',
+    source: '广州必贝特医药股份有限公司公告《自愿披露关于 BEBT-706 临床试验申请获得国家药品监督管理局受理的公告》（公告编号 2026-041，2026-12-25 披露，董事会落款 2026-12-26）· 巨潮资讯',
+    sourceLinks: [
+      { label: '必贝特公告原文（2026-12-25，公告编号 2026-041）· 巨潮资讯', url: 'https://www.cninfo.com.cn/new/disclosure/detail?plate=sse&orgId=9900056244&stockCode=688759&announcementId=1225747613&announcementTime=2026-12-25%2008:00' },
+    ],
+  },
 ];
 
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
+  {
+    id: 'e52', date: '2026-12-25', type: '试验推进', level: '一般',
+    title: '必贝特 BEBT-706（PCSK9/Lp(a) 双靶点 siRNA）临床试验申请获 NMPA 受理',
+    summary: '广州必贝特医药股份有限公司 2026 年 12 月 25 日披露公告（公告编号 2026-041，董事会落款 12 月 26 日），公司自主研发的 PCSK9/Lp(a) 双靶点小干扰 RNA（siRNA）药物 BEBT-706 注射液临床试验申请已获中国国家药品监督管理局（NMPA）正式受理，受理号 CXHL2601648，申请事项为境内生产药品注册临床试验。BEBT-706 基于 GDOC（GalNAc 双寡核苷酸偶联物）递送平台，同时靶向编码 PCSK9 的 mRNA 与编码载脂蛋白(a)［apo(a)］的 LPA mRNA，皮下注射后经 ASGPR 介导内吞递送至肝细胞，同时沉默两基因表达，拟用于治疗伴有脂蛋白(a)水平升高且低密度脂蛋白胆固醇水平高于其个体治疗目标的成年患者。非临床研究显示，人源化基因工程小鼠单次给予 10 mg/kg 后，血清 Lp(a) 与 PCSK9 水平最大降幅均不低于 93%，另一项小鼠试验中双靶点抑制较两种单靶点 siRNA 联合给药更强且更持久。公告未披露人体剂量、给药间隔、试验分期与任何临床数据；受理不等于临床试验批准，尚需获得 NMPA 临床试验批准，动物结果不能推断人体疗效。',
+    source: '广州必贝特医药股份有限公司公告（公告编号 2026-041，2026-12-25 披露，董事会落款 2026-12-26）· 巨潮资讯',
+    sourceLinks: [
+      { label: '必贝特公告原文（2026-12-25，公告编号 2026-041）· 巨潮资讯', url: 'https://www.cninfo.com.cn/new/disclosure/detail?plate=sse&orgId=9900056244&stockCode=688759&announcementId=1225747613&announcementTime=2026-12-25%2008:00' },
+    ],
+    drug: 'BEBT-706注射液', target: 'PCSK9 / LPA（载脂蛋白(a)）', tech: 'siRNA', stage: '早期在研',
+  },
   {
     id: 'e51', date: '2026-12-24', type: '试验推进', level: '一般',
     title: '步长制药 BC923 注射液（AGT 靶向小核酸）正式开展 I 期临床研究',
@@ -1333,6 +1354,10 @@ export const TRIALS = [
   { id: 't34', trial: 'BC923 注射液 I 期', drug: 'BC923注射液', phase: 'I期', indication: '高血压（健康成年参与者与轻度高血压患者）', endpoint: '安全性、耐受性、药代动力学和药效学', status: '进行中（2026-12 正式开展）', result: '在研中，尚未公布关键结果；公告未披露样本量与剂量', nct: '', changeLog: '2026-10 获中国 NMPA《药物临床试验批准通知书》（10-29 披露，公告编号 2026-150）→ 2026-12-24 步长制药公告获北京友谊医院伦理审查同意，随机、双盲、安慰剂对照 I 期研究正式开展。',
     sourceLinks: [
       { label: '步长制药公告原文（2026-12-24）· 凤凰网转载', url: 'https://feng.ifeng.com/c/8z8NKgnI3f5' },
+    ], },
+  { id: 't35', trial: 'BEBT-706 临床试验申请', drug: 'BEBT-706注射液', phase: '临床试验申请受理', indication: '脂蛋白(a)水平升高且 LDL-C 高于个体治疗目标的成年患者', endpoint: '公告未披露（尚待 NMPA 临床试验批准）', status: '已受理（2026-12，受理号 CXHL2601648）', result: '在研中，尚未公布关键结果；仅有非临床数据：人源化基因工程小鼠单次 10 mg/kg 后血清 Lp(a) 与 PCSK9 最大降幅均不低于 93%', nct: '', changeLog: '2026-12-25 必贝特披露 BEBT-706 临床试验申请获中国 NMPA 受理（公告编号 2026-041，受理号 CXHL2601648）→ 受理不等于临床试验批准，尚需获批后才能开展研究。',
+    sourceLinks: [
+      { label: '必贝特公告原文（2026-12-25，公告编号 2026-041）· 巨潮资讯', url: 'https://www.cninfo.com.cn/new/disclosure/detail?plate=sse&orgId=9900056244&stockCode=688759&announcementId=1225747613&announcementTime=2026-12-25%2008:00' },
     ], },
 ];
 
