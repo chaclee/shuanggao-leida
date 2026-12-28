@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-27';
+export const DATA_AS_OF = '2026-12-28';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -624,6 +624,18 @@ export const DRUGS = [
       { label: '必贝特公告原文（2026-12-25，公告编号 2026-041）· 巨潮资讯', url: 'https://www.cninfo.com.cn/new/disclosure/detail?plate=sse&orgId=9900056244&stockCode=688759&announcementId=1225747613&announcementTime=2026-12-25%2008:00' },
     ],
   },
+  {
+    id: 'd42', name: 'HDY015（QCZ484 + 英克司兰）', nameEn: 'HDY015 (QCZ484 + Inclisiran)', target: '血管紧张素原（AGT）+ PCSK9',
+    tech: 'siRNA', stage: 'II期', category: '降压',
+    mechanism: '诺华的双靶点 siRNA 自由联合方案：QCZ484 为靶向肝脏血管紧张素原（AGT）mRNA 的 GalNAc-siRNA，从上游减少肾素-血管紧张素系统底物以降低血压；英克司兰为靶向 PCSK9 的 siRNA，减少 LDL 受体降解以降低 LDL-C。两药在 II 期研究中于第 1 天各给药一次，探索一次给药同时兼顾降压与降脂的药效学与安全性；该联合用法尚在研究中，疗效与安全性尚未确立。',
+    indication: '原发性高血压合并高胆固醇血症（在研适应症）；II 期研究（NCT07610278）招募 18–75 岁、诊室收缩压 ≥130 且 <175 mmHg（服用 0–2 种降压药）、他汀稳定治疗下空腹 LDL-C ≥70 且 <190 mg/dL、甘油三酯 <400 mg/dL 的参与者，计划入组 120 人，2026 年 5 月 29 日启动，登记状态为招募中（2026-12-18 更新）。',
+    endpoint: '在研中，尚未公布关键结果。II 期为多中心、随机、双盲、析因设计研究，比较 QCZ484 与英克司兰联合、QCZ484 单用、英克司兰单用与安慰剂的药效学、安全性和耐受性，研究最长 12 个月，预计 2028 年 1 月 28 日完成。QCZ484 首次人体研究（ESC 2026 摘要）：≥150 mg 剂量第 29 天起 AGT 抑制 >90%，>80% 抑制持续至第 24 周及以后；轻度高血压患者 150 mg 与 300 mg 组第 4 周 24 小时动态收缩压最大降幅 >12 mmHg、舒张压 >5 mmHg，降压效果持续至 6 个月，总体耐受性良好。联合方案能否同时实现持续降压与降脂尚待本研究验证。',
+    source: '诺华临床试验登记页 NCT07610278（2026-12-18 更新）；QCZ484 首次人体研究 ESC 2026 摘要（2026-08-30）',
+    sourceLinks: [
+      { label: '诺华临床试验页 NCT07610278（2026-12-18 更新）', url: 'https://www.novartis.com/clinicaltrials/study/nct07610278' },
+      { label: 'QCZ484 首次人体研究摘要（ESC 2026）', url: 'https://file1.dxycdn.com/p/s183/2026/0828/479/0270745060825823902.html' },
+    ],
+  },
 ];
 
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
@@ -682,6 +694,17 @@ export const RADAR_EVENTS = [
       { label: 'Arrowhead 公告原文（2026-12-18，Business Wire）', url: 'https://www.businesswire.com/news/home/20261218734737/en/Arrowhead-Pharmaceuticals-Announces-U.S.-FDA-Acceptance-of-Plozasiran-Supplemental-New-Drug-Application-with-Priority-Review-and-PDUFA-Goal-Date-of-May-2-2027' },
     ],
     drug: 'Plozasiran', target: '载脂蛋白 C-III（APOC3）', tech: 'siRNA', stage: '已上市',
+  },
+  {
+    id: 'e53', date: '2026-12-18', type: '试验推进', level: '一般',
+    title: '诺华 HDY015（QCZ484 + 英克司兰）双靶点 siRNA 联合 II 期研究招募中：一次给药兼顾降压与降脂',
+    summary: '诺华临床试验登记页 2026 年 12 月 18 日更新显示，HDY015 II 期研究（NCT07610278，诺华编号 CHDY015A12201）处于招募状态。该研究为多中心、随机、双盲、析因设计，计划入组 120 名 18–75 岁原发性高血压合并高胆固醇血症参与者（诊室收缩压 ≥130 且 <175 mmHg、服用 0–2 种降压药，他汀稳定治疗下空腹 LDL-C ≥70 且 <190 mg/dL、甘油三酯 <400 mg/dL），2026 年 5 月 29 日启动，预计 2028 年 1 月 28 日完成。HDY015 为 QCZ484 与英克司兰的自由联合：QCZ484 是靶向肝脏血管紧张素原（AGT）mRNA 的 GalNAc-siRNA，英克司兰是靶向 PCSK9 的 siRNA；参与者在第 1 天随机接受联合、QCZ484 单用、英克司兰单用或安慰剂各一次，研究最长 12 个月，评价药效学、安全性和耐受性。QCZ484 首次人体研究（ESC 2026 摘要）显示，≥150 mg 剂量 AGT 抑制 >90% 且 >80% 抑制持续至第 24 周及以后，轻度高血压患者 24 小时动态收缩压最大降幅 >12 mmHg、效果持续至 6 个月。联合方案的疗效与安全性尚未确立，尚未公布关键结果。',
+    source: '诺华临床试验登记页 NCT07610278（2026-12-18 更新）；QCZ484 首次人体研究 ESC 2026 摘要（2026-08-30）',
+    sourceLinks: [
+      { label: '诺华临床试验页 NCT07610278（2026-12-18 更新）', url: 'https://www.novartis.com/clinicaltrials/study/nct07610278' },
+      { label: 'QCZ484 首次人体研究摘要（ESC 2026）', url: 'https://file1.dxycdn.com/p/s183/2026/0828/479/0270745060825823902.html' },
+    ],
+    drug: 'HDY015（QCZ484 + 英克司兰）', target: '血管紧张素原（AGT）+ PCSK9', tech: 'siRNA', stage: 'II期',
   },
   {
     id: 'e45', date: '2026-12-17', type: '指南更新', level: '重要',
@@ -1358,6 +1381,10 @@ export const TRIALS = [
   { id: 't35', trial: 'BEBT-706 临床试验申请', drug: 'BEBT-706注射液', phase: '临床试验申请受理', indication: '脂蛋白(a)水平升高且 LDL-C 高于个体治疗目标的成年患者', endpoint: '公告未披露（尚待 NMPA 临床试验批准）', status: '已受理（2026-12，受理号 CXHL2601648）', result: '在研中，尚未公布关键结果；仅有非临床数据：人源化基因工程小鼠单次 10 mg/kg 后血清 Lp(a) 与 PCSK9 最大降幅均不低于 93%', nct: '', changeLog: '2026-12-25 必贝特披露 BEBT-706 临床试验申请获中国 NMPA 受理（公告编号 2026-041，受理号 CXHL2601648）→ 受理不等于临床试验批准，尚需获批后才能开展研究。',
     sourceLinks: [
       { label: '必贝特公告原文（2026-12-25，公告编号 2026-041）· 巨潮资讯', url: 'https://www.cninfo.com.cn/new/disclosure/detail?plate=sse&orgId=9900056244&stockCode=688759&announcementId=1225747613&announcementTime=2026-12-25%2008:00' },
+    ], },
+  { id: 't36', trial: 'HDY015 II 期（QCZ484 + 英克司兰）', drug: 'HDY015（QCZ484 + 英克司兰）', phase: 'II期', indication: '原发性高血压合并高胆固醇血症', endpoint: '药效学、安全性和耐受性（联合 vs 各单药 vs 安慰剂）', status: '招募中（2026-05-29 启动，预计 2028-01-28 完成）', result: '在研中，尚未公布关键结果；计划入组 120 人，第 1 天各给药一次，研究最长 12 个月', nct: 'NCT07610278', changeLog: '2026-05-29 II 期研究启动 → 2026-12-18 登记页更新，状态为招募中；QCZ484 首次人体研究数据已于 ESC 2026 公布（AGT 抑制 >90%、降压持续至 6 个月）。',
+    sourceLinks: [
+      { label: '诺华临床试验页 NCT07610278（2026-12-18 更新）', url: 'https://www.novartis.com/clinicaltrials/study/nct07610278' },
     ], },
 ];
 
