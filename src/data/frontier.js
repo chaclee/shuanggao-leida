@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-28';
+export const DATA_AS_OF = '2026-12-29';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -215,14 +215,16 @@ export const DRUGS = [
     tech: '反义寡核苷酸', stage: 'III期完成', category: 'Lp(a)',
     mechanism: 'GalNAc 偶联反义寡核苷酸，降解肝脏 apo(a) 的 mRNA，减少 Lp(a) 生成。',
     indication: '已确诊心血管疾病且 Lp(a) 升高的患者（探索性适应症）。',
-    endpoint: 'II期 Lp(a) 降幅最高约 80%；III期 Lp(a)HORIZON 试验主要心血管终点未达到（HR 1.02，12.3% vs 12.1%），开发项目已终止。',
-    source: 'Lp(a)HORIZON 试验，2026-11-07 AHA 大会公布并发表于 NEJM；ClinicalTrials.gov NCT04023552',
+    endpoint: 'II期 Lp(a) 降幅最高约 80%；III期 Lp(a)HORIZON 试验主要心血管终点未达到（HR 1.02，12.3% vs 12.1%），开发项目已终止。诺华随后终止其余四项 III 期研究：ADD-VANTAGE（英克司兰背景治疗，246 人，NCT06813911）、HORIZON 开放标签延长（4,309 人，NCT07517263）、滚动延长项目（322 人，NCT06875973）与血浆分离置换开放标签延长（41 人，NCT05900141），登记终止原因均为 HORIZON 未达主要终点。',
+    source: 'Lp(a)HORIZON 试验，2026-11-07 AHA 大会公布并发表于 NEJM；ClinicalTrials.gov NCT04023552、NCT06813911、NCT07517263、NCT06875973、NCT05900141',
     image: 'https://upload.wikimedia.org/wikipedia/commons/8/8d/Antisense_DNA_oligonucleotide.svg',
     imageCaption: '反义寡核苷酸作用机制示意（非本产品实物）',
     imageCredit: 'Wikimedia Commons',
     sourceLinks: [
       { label: 'Lp(a)HORIZON（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/43001734/' },
       { label: 'ClinicalTrials.gov NCT04023552', url: 'https://clinicaltrials.gov/study/NCT04023552' },
+      { label: 'ClinicalTrials.gov NCT06813911（ADD-VANTAGE，已终止）', url: 'https://clinicaltrials.gov/study/NCT06813911' },
+      { label: 'ClinicalTrials.gov NCT07517263（HORIZON 延长，已终止）', url: 'https://clinicaltrials.gov/study/NCT07517263' },
     ],
   },
   {
@@ -641,6 +643,19 @@ export const DRUGS = [
 // ---------------- 前沿技术雷达：研发事件（按时间倒序，截至 2026-12-04） ----------------
 // type: 试验推进 | 结果公布 | 获批 | 失败/未达终点 | 指南更新
 export const RADAR_EVENTS = [
+  {
+    id: 'e54', date: '2026-12-28', type: '失败/未达终点', level: '一般',
+    title: '诺华终止 pelacarsen 其余四项 III 期研究：Lp(a)HORIZON 未达终点后 ASCVD 项目全面收尾',
+    summary: 'ClinicalTrials.gov 登记显示，诺华已终止 pelacarsen（TQJ230，靶向 apo(a) 的反义寡核苷酸）其余四项 III 期研究，四项登记的终止原因一致：申办方在 Lp(a)HORIZON 研究（NCT04023552）未达到主要终点后终止研究。四项分别为：ADD-VANTAGE（NCT06813911，246 名已确诊 ASCVD、Lp(a) ≥175 nmol/L 且 LDL-C >70 mg/dL 患者，在英克司兰背景治疗上加用 pelacarsen 或安慰剂，主要终点为第 6 个月 Lp(a) 变化；2026 年 10 月 25 日实际完成，登记 12 月 18 日更新为已终止）；HORIZON 完成者开放标签延长（NCT07517263，4,309 人，评价长期安全性与耐受性；2026 年 11 月 18 日实际完成，登记 12 月 28 日更新）；滚动延长项目（NCT06875973，322 人；2026 年 10 月 23 日实际完成，登记 11 月 27 日更新）；血浆分离置换母研究开放标签延长（NCT05900141，41 人；2026 年 10 月 15 日实际完成，登记 11 月 10 日更新）。背景为 Lp(a)HORIZON（8,323 人）中 pelacarsen 使 Lp(a) 下降约 78%，但主要心血管终点未达到（12.3% 对 12.1%，HR 1.02），诺华此前已宣布终止其 ASCVD 开发项目；本次四项终止为该决定的登记落地，未公布新的疗效结果，登记亦未将安全性列为终止原因。本条为 2026-12-29 回填的站内缺口，非当日新消息。',
+    source: 'ClinicalTrials.gov 登记 NCT06813911（2026-12-18 更新）、NCT07517263（2026-12-28 更新）、NCT06875973（2026-11-27 更新）、NCT05900141（2026-11-10 更新）；Lp(a)HORIZON（NEJM 2026-11-07）',
+    sourceLinks: [
+      { label: 'ClinicalTrials.gov NCT06813911（ADD-VANTAGE，已终止）', url: 'https://clinicaltrials.gov/study/NCT06813911' },
+      { label: 'ClinicalTrials.gov NCT07517263（HORIZON 延长，已终止）', url: 'https://clinicaltrials.gov/study/NCT07517263' },
+      { label: 'ClinicalTrials.gov NCT06875973（滚动延长，已终止）', url: 'https://clinicaltrials.gov/study/NCT06875973' },
+      { label: 'ClinicalTrials.gov NCT05900141（开放标签延长，已终止）', url: 'https://clinicaltrials.gov/study/NCT05900141' },
+    ],
+    drug: 'Pelacarsen', target: 'Lp(a)', tech: '反义寡核苷酸', stage: 'III期完成',
+  },
   {
     id: 'e52', date: '2026-12-25', type: '试验推进', level: '一般',
     title: '必贝特 BEBT-706（PCSK9/Lp(a) 双靶点 siRNA）临床试验申请获 NMPA 受理',
@@ -1314,7 +1329,7 @@ export const TRIALS = [
       { label: 'CLEAR Outcomes（NEJM 2023）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/36876740/' },
       { label: 'ClinicalTrials.gov NCT02993406', url: 'https://clinicaltrials.gov/study/NCT02993406' },
     ], },
-  { id: 't11', trial: 'Lp(a)HORIZON', drug: 'Pelacarsen', phase: 'III期', indication: '已确诊心血管疾病且 Lp(a) 升高', endpoint: '主要心血管事件（MACE）', status: '已完成（主要终点未达到）', result: '主要终点 12.3% vs 12.1%，HR 1.02（NEJM 2026-11-07）；开发项目已终止', nct: 'NCT04023552', changeLog: '2026-09 申办方公布 topline 未达终点 → 2026-11-07 AHA 大会公布完整结果并发表于 NEJM → 诺华宣布终止 ASCVD 开发项目。',
+  { id: 't11', trial: 'Lp(a)HORIZON', drug: 'Pelacarsen', phase: 'III期', indication: '已确诊心血管疾病且 Lp(a) 升高', endpoint: '主要心血管事件（MACE）', status: '已完成（主要终点未达到）', result: '主要终点 12.3% vs 12.1%，HR 1.02（NEJM 2026-11-07）；开发项目已终止', nct: 'NCT04023552', changeLog: '2026-09 申办方公布 topline 未达终点 → 2026-11-07 AHA 大会公布完整结果并发表于 NEJM → 诺华宣布终止 ASCVD 开发项目 → 2026-11 至 12 月其余四项 III 期研究（ADD-VANTAGE、HORIZON 延长、滚动延长、血浆分离置换延长）登记状态陆续更新为已终止。',
      sourceLinks: [
       { label: 'Lp(a)HORIZON（NEJM 2026）· PubMed', url: 'https://pubmed.ncbi.nlm.nih.gov/43001734/' },
       { label: 'ClinicalTrials.gov NCT04023552', url: 'https://clinicaltrials.gov/study/NCT04023552' },
@@ -1385,6 +1400,13 @@ export const TRIALS = [
   { id: 't36', trial: 'HDY015 II 期（QCZ484 + 英克司兰）', drug: 'HDY015（QCZ484 + 英克司兰）', phase: 'II期', indication: '原发性高血压合并高胆固醇血症', endpoint: '药效学、安全性和耐受性（联合 vs 各单药 vs 安慰剂）', status: '招募中（2026-05-29 启动，预计 2028-01-28 完成）', result: '在研中，尚未公布关键结果；计划入组 120 人，第 1 天各给药一次，研究最长 12 个月', nct: 'NCT07610278', changeLog: '2026-05-29 II 期研究启动 → 2026-12-18 登记页更新，状态为招募中；QCZ484 首次人体研究数据已于 ESC 2026 公布（AGT 抑制 >90%、降压持续至 6 个月）。',
     sourceLinks: [
       { label: '诺华临床试验页 NCT07610278（2026-12-18 更新）', url: 'https://www.novartis.com/clinicaltrials/study/nct07610278' },
+    ], },
+  { id: 't37', trial: 'ADD-VANTAGE 等四项 pelacarsen III 期研究', drug: 'Pelacarsen', phase: 'III期', indication: '已确诊 ASCVD 且 Lp(a) 升高（及延长研究人群）', endpoint: 'ADD-VANTAGE：第 6 个月 Lp(a) 变化；三项延长：长期安全性与耐受性', status: '已终止（2026-11 至 12 月登记更新）', result: '四项均由申办方在 Lp(a)HORIZON 未达主要终点后终止，未公布新的疗效结果：ADD-VANTAGE 246 人（NCT06813911）、HORIZON 开放标签延长 4,309 人（NCT07517263）、滚动延长 322 人（NCT06875973）、血浆分离置换开放标签延长 41 人（NCT05900141）', nct: 'NCT06813911 / NCT07517263 / NCT06875973 / NCT05900141', changeLog: '2026-11-07 Lp(a)HORIZON 完整结果公布、主要终点未达到（HR 1.02）→ 2026-11-10、11-27、12-18、12-28 四项研究登记陆续更新为已终止，终止原因均为 HORIZON 未达主要终点。',
+    sourceLinks: [
+      { label: 'ClinicalTrials.gov NCT06813911（ADD-VANTAGE，已终止）', url: 'https://clinicaltrials.gov/study/NCT06813911' },
+      { label: 'ClinicalTrials.gov NCT07517263（HORIZON 延长，已终止）', url: 'https://clinicaltrials.gov/study/NCT07517263' },
+      { label: 'ClinicalTrials.gov NCT06875973（滚动延长，已终止）', url: 'https://clinicaltrials.gov/study/NCT06875973' },
+      { label: 'ClinicalTrials.gov NCT05900141（开放标签延长，已终止）', url: 'https://clinicaltrials.gov/study/NCT05900141' },
     ], },
 ];
 
