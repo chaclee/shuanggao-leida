@@ -9,7 +9,7 @@
 //   BaxDuo-Arctic NCT06268873、BaxDuo-Pacific NCT06742723），其余只写试验名 + 公开来源，不写不确定的 NCT 号。
 // - 本站不收录任何个人健康数据。
 
-export const DATA_AS_OF = '2026-12-29';
+export const DATA_AS_OF = '2026-12-30';
 export const DATA_CALIBER =
   '本站收录为人工整理的公开情报（截至 2026-12-01），不是全球试验数据库的全量统计；' +
   '数字均为已发表试验或企业公告披露的结果，详见各条目来源。';
@@ -518,14 +518,15 @@ export const DRUGS = [
     ],
   },
   {
-    id: 'd33', name: '莱达西贝普', nameEn: 'Lerodalcibep（LEROCHOL®，乐瑞泊®）', target: 'PCSK9',
+    id: 'd33', name: '莱达西贝普', nameEn: 'Lerodalcibep（LEROCHOL® / Lyrokaul，乐瑞泊®）', target: 'PCSK9',
     tech: '融合蛋白', stage: '已上市', category: '降脂',
     mechanism: '第三代 PCSK9 抑制剂：由 PCSK9 结合域（Adnectin）与人血清白蛋白（HSA）组成的重组融合蛋白，以皮摩尔级亲和力结合 PCSK9，阻止其降解肝细胞 LDL 受体，从而加速 LDL-C 清除；作用原理与 PCSK9 单克隆抗体相同。',
     indication: '成人高胆固醇血症（含杂合子型家族性高胆固醇血症 HeFH），作为饮食与运动的辅助降低 LDL-C。',
-    endpoint: '全球及中国临床研究显示 LDL-C 降幅持续 ≥60%，安全性与耐受性良好；自动注射器子研究中，最多 12 剂每月一次给药后，末次访视 LDL-C 较原始基线平均降低 65.4%。尚无心血管结局数据。',
-    source: '云顶新耀公告（2026-12-04）；美国 FDA 批准（2025-12-12）',
+    endpoint: '全球及中国临床研究显示 LDL-C 降幅持续 ≥60%，安全性与耐受性良好；自动注射器子研究中，最多 12 剂每月一次给药后，末次访视 LDL-C 较原始基线平均降低 65.4%。欧盟三项主要研究（EMA 评估）：478 名 HeFH 成人 24 周 LDL-C 平均下降约 51%（安慰剂上升 8%）；两项共 1,844 名 ASCVD 或高危成人研究 52 周分别下降 55% 与 49%（安慰剂下降 0.1% 与上升 0.3%）。2026-09-18 获欧盟上市许可（商品名 Lyrokaul，每月一次皮下注射）。尚无心血管结局数据。',
+    source: '云顶新耀公告（2026-12-04）；美国 FDA 批准（2025-12-12）；EMA Lyrokaul 产品页（欧盟上市许可 2026-09-18）',
     sourceLinks: [
       { label: '云顶新耀公告（2026-12-04）· 官网', url: 'https://www.everestmedicines.com/news/everest-medicines-announces-china-nmpa/0e0bb668-6f7b-4ca7-bff3-20fe380ed3af' },
+      { label: 'EMA Lyrokaul 产品页（欧盟上市许可 2026-09-18）', url: 'https://www.ema.europa.eu/en/medicines/human/EPAR/lyrokaul' },
       { label: 'Lerodalcibep · PubMed检索', url: 'https://pubmed.ncbi.nlm.nih.gov/?term=lerodalcibep' },
     ],
   },
@@ -1038,6 +1039,16 @@ export const RADAR_EVENTS = [
       { label: 'ClinicalTrials.gov NCT07839936', url: 'https://clinicaltrials.gov/study/NCT07839936' },
     ],
     drug: 'VERVE-102', target: 'PCSK9（基因）', tech: '基因编辑', stage: 'II期',
+  },
+  {
+    id: 'e55', date: '2026-09-18', type: '获批', level: '重要',
+    title: '莱达西贝普（Lyrokaul）获欧盟上市许可：每月一次皮下注射的 PCSK9 融合蛋白',
+    summary: '欧洲药品管理局（EMA）产品页显示，莱达西贝普（lerodalcibep，欧盟商品名 Lyrokaul）于 2026 年 9 月 18 日获得全欧盟有效的上市许可（CHMP 积极意见 2026 年 7 月 23 日通过，上市许可持有人 LIB Therapeutics B.V.，EMA 产品编号 EMEA/H/C/006694），用于成人原发性高胆固醇血症（杂合子家族性与非家族性）或混合型血脂异常，作为饮食辅助：最大耐受剂量他汀仍未达 LDL-C 目标时与他汀（可加其他降脂药）联用，或他汀不耐受/禁忌者单用或与其他降脂药联用。该药为 PCSK9 结合融合蛋白，每月一次皮下注射（腹部或大腿前部上方，经培训可自行注射），处方药，并列入 EMA 额外监测名单。批准基于三项主要研究：478 名 HeFH 成人 24 周 LDL-C 平均下降约 51%，安慰剂组上升 8%；两项共 1,844 名 ASCVD 或 ASCVD 高危成人研究 52 周 LDL-C 分别下降 55% 与 49%，安慰剂组分别下降 0.1% 与上升 0.3%；第 4 周达到的降脂效果在研究期间保持一致。最常见不良反应（发生率不超过十分之一）为注射部位反应（如发红、瘀青）；EMA 认为其获益大于风险。该药此前已于 2025 年 12 月 12 日获美国 FDA 批准（商品名 LEROCHOL®）；中国预充式自动注射器上市申请已于 2026 年 12 月 4 日获 NMPA 受理。尚无心血管结局数据。本条为 2026-12-30 回填的站内缺口，非当日新消息。',
+    source: 'EMA Lyrokaul 产品页（欧盟上市许可 2026-09-18，页面 2026-11-25 更新）',
+    sourceLinks: [
+      { label: 'EMA Lyrokaul 产品页（欧盟上市许可 2026-09-18）', url: 'https://www.ema.europa.eu/en/medicines/human/EPAR/lyrokaul' },
+    ],
+    drug: '莱达西贝普', target: 'PCSK9', tech: '融合蛋白', stage: '已上市',
   },
   {
     id: 'e26', date: '2026-09-15', type: '失败/未达终点', level: '重要',
